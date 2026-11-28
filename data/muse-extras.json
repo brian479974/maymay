@@ -453822,6 +453822,2706 @@
      "original": "/muse-assets/costume/originals/muse-costume-f563.jpg"
     }
    ]
+  },
+  {
+   "id": "muse-costume-m420",
+   "kind": "costume",
+   "code": "MCO-420",
+   "title": {
+    "zh": "不丹男装 · 格纹织锦长袍 · 白色宽袖口",
+    "en": "Bhutanese gho · Plaid brocade robe · White cuffs"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 不丹 传统 男装 深红 黑色 格纹 织锦 及膝 长袍 交领 织带 白色 宽袖口 黑色 及膝长袜 皮鞋 披巾 腰带 腕表 竹篮",
+    "en": "menswear outfit board bhutanese gho red black plaid woven knee length robe white cuffs black knee socks black shoes kabney scarf woven belt watch bamboo basket"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m420_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m420.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m420.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m420.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m421",
+   "kind": "costume",
+   "code": "MCO-421",
+   "title": {
+    "zh": "埃塞俄比亚白色长衫 · 织纹边 · 白纱披肩",
+    "en": "Ethiopian white tunic · Woven border · Gauze shawl"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 埃塞俄比亚 传统 男装 白色 棉纱 及膝 长衫 金绿红 织纹边 长袖 白色 窄管 长裤 白色 披肩 深棕 皮鞋 手杖 银十字 腕表 咖啡壶 皮带",
+    "en": "menswear outfit board ethiopian men white cotton tunic tibeb border white trousers gauze shawl brown shoes walking stick silver cross watch coffee pot belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m421_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m421.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m421.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m421.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m422",
+   "kind": "costume",
+   "code": "MCO-422",
+   "title": {
+    "zh": "哥伦比亚毛毯披肩 · 灰褐羊毛 · 编织宽边帽",
+    "en": "Colombian ruana · Taupe wool · Woven hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 哥伦比亚 传统 毛毯 披肩 灰褐色 羊毛 白色 长袖 棉衬衫 深棕 长裤 皮革 短靴 编织 宽边帽 斜背包 腕表 咖啡豆袋 方巾",
+    "en": "menswear outfit board colombian ruana taupe wool poncho white cotton shirt brown trousers leather boots woven sombrero vueltiao satchel watch coffee sack neckerchief"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m422_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m422.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m422.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m422.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m423",
+   "kind": "costume",
+   "code": "MCO-423",
+   "title": {
+    "zh": "安达卢西亚短外套 · 黑色平顶宽边帽 · 高腰长裤",
+    "en": "Andalusian traje corto · Flat-brim hat · High-waist trousers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 西班牙 安达卢西亚 传统 黑色 短版 外套 白色 立领 细褶 衬衫 黑色 高腰 长裤 短靴 平顶 宽边帽 红色 腰带 腕表 响板 皮手套",
+    "en": "menswear outfit board andalusian traje corto black cropped jacket white pleated shirt black high waist trousers ankle boots cordobes hat red sash watch castanets gloves"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m423_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m423.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m423.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m423.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m424",
+   "kind": "costume",
+   "code": "MCO-424",
+   "title": {
+    "zh": "阿富汗长衫配刺绣背心 · 浅灰长衫 · 羊毛圆帽",
+    "en": "Afghan perahan tunban · Embroidered vest · Pakol hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 阿富汗 传统 浅灰色 及膝 长衫 宽松 长裤 黑底 金色 刺绣 背心 深棕 皮鞋 羊毛 圆帽 披肩 腕表 青金石 钱包",
+    "en": "menswear outfit board afghan perahan tunban light grey tunic trousers black gold embroidered vest brown shoes pakol hat wool shawl watch lapis beads purse"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m424_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m424.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m424.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m424.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m425",
+   "kind": "costume",
+   "code": "MCO-425",
+   "title": {
+    "zh": "爪哇传统礼服 · 黑色立领外套 · 蜡染纱笼",
+    "en": "Javanese beskap · Black jacket · Batik jarik"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 印尼 爪哇 传统 礼服 黑色 立领 合身 短外套 银扣 棕色 蜡染 及踝 纱笼 黑色 皮鞋 蜡染 头巾帽 短剑 怀表 茉莉花 皮带",
+    "en": "menswear outfit board javanese beskap black stand collar jacket brown batik jarik sarong black shoes blangkon keris dagger pocket watch jasmine belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m425_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m425.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m425.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m425.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m426",
+   "kind": "costume",
+   "code": "MCO-426",
+   "title": {
+    "zh": "大正书生 · 和服配立领衬衫 · 绑带短靴",
+    "en": "Taisho student · Kimono over shirt · Lace-up boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 日本 大正 书生 深蓝色 长袖 和服 白色 立领 衬衫 灰色 条纹 袴 黑色 皮革 绑带 短靴 学生帽 圆框眼镜 线装书 钢笔 和纸伞 书包",
+    "en": "menswear outfit board taisho shosei student navy kimono white stand collar shirt grey striped hakama black lace up boots student cap round glasses book pen paper umbrella satchel"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m426_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m426.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m426.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m426.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m427",
+   "kind": "costume",
+   "code": "MCO-427",
+   "title": {
+    "zh": "唐制圆领袍 · 赭红窄袖 · 黑色革带",
+    "en": "Tang-style round-collar robe · Ochre red · Leather belt"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 汉服 唐制 圆领袍 赭红色 窄袖 长袍 开衩 白色 长裤 黑色 革带 金色 带銙 长筒 皮靴 幞头 玉佩 折扇 钱袋",
+    "en": "menswear outfit board hanfu tang dynasty round collar robe ochre red narrow sleeves white trousers black leather belt gold plaques tall boots futou hat jade pendant folding fan purse"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m427_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m427.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m427.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m427.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m428",
+   "kind": "costume",
+   "code": "MCO-428",
+   "title": {
+    "zh": "藏袍 · 深褐羊毛 · 仿毛边",
+    "en": "Tibetan chuba · Brown wool · Faux fur trim"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 藏族 传统 藏袍 深褐色 羊毛 交领 右衽 宽袖 仿毛边 红色 宽腰带 白色 立领 内衫 软皮 长靴 珊瑚 绿松石 皮帽 嘎乌盒 银柄小刀",
+    "en": "menswear outfit board tibetan chuba brown wool robe faux fur trim red sash white band collar shirt soft leather boots coral turquoise beads fur hat silver amulet knife"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m428_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m428.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m428.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m428.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m429",
+   "kind": "costume",
+   "code": "MCO-429",
+   "title": {
+    "zh": "七十年代迪斯可白西装 · 喇叭裤 · 黑色缎面衬衫",
+    "en": "1970s disco white suit · Flares · Black satin shirt"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 七十年代 迪斯可 复古 白色 单排扣 西装外套 大尖翻领 高腰 喇叭裤 黑色 缎面 衬衫 白色 厚底 皮鞋 金链 腕表 墨镜 戒指 皮带",
+    "en": "menswear outfit board 1970s disco white suit wide lapels high waist flares black satin shirt big collar white platform shoes gold chain watch sunglasses ring belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m429_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m429.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m429.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m429.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m430",
+   "kind": "costume",
+   "code": "MCO-430",
+   "title": {
+    "zh": "复古列车长 · 深藏青制服 · 怀表",
+    "en": "Vintage train conductor · Navy uniform · Pocket watch"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 复古 列车长 深藏青 双排扣 制服 外套 金扣 立领 白色 衬衫 黑色 领带 直筒 长裤 亮面 皮鞋 大檐帽 怀表 哨子 剪票钳 皮手套",
+    "en": "menswear outfit board vintage train conductor navy double breasted uniform gold buttons white shirt black tie navy trousers black shoes peaked cap pocket watch whistle ticket punch gloves"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m430_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m430.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m430.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m430.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m431",
+   "kind": "costume",
+   "code": "MCO-431",
+   "title": {
+    "zh": "魔术师 · 黑色红里斗篷 · 高顶礼帽",
+    "en": "Magician · Red-lined black cape · Top hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 魔术师 黑色 燕尾 外套 缎面 翻领 白色 衬衫 白色 领结 黑色 背心 长裤 亮面 皮鞋 红里 斗篷 高顶礼帽 魔术棒 白手套 扑克牌 丝巾",
+    "en": "menswear outfit board magician black tailcoat white shirt white bow tie black waistcoat trousers patent shoes red lined cape top hat magic wand white gloves playing cards silk scarf"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m431_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m431.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m431.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m431.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m432",
+   "kind": "costume",
+   "code": "MCO-432",
+   "title": {
+    "zh": "复古理发师 · 白色立领外套 · 黑色领结",
+    "en": "Vintage barber · White tunic · Black bow tie"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 复古 理发师 白色 短版 立领 外套 侧扣 黑色 细领结 黑色 直筒 长裤 亮面 皮鞋 剪刀 梳子 推剪 刮胡刷 毛巾",
+    "en": "menswear outfit board vintage barber white stand collar jacket black bow tie black trousers patent shoes scissors comb clippers shaving brush towel"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m432_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m432.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m432.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m432.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m433",
+   "kind": "costume",
+   "code": "MCO-433",
+   "title": {
+    "zh": "养蜂人 · 白色连身养蜂服 · 网纱帽",
+    "en": "Beekeeper · White bee suit · Veil hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 养蜂人 白色 长袖 连身 养蜂服 拉链 白色 长筒 胶靴 网纱 养蜂帽 皮革 长手套 熏烟器 蜂巢片 蜂蜜",
+    "en": "menswear outfit board beekeeper white bee suit zip white rubber boots veil hat long leather gloves smoker honeycomb frame honey jar"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m433_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m433.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m433.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m433.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m434",
+   "kind": "costume",
+   "code": "MCO-434",
+   "title": {
+    "zh": "击剑白衣 · 击剑外衣 · 花剑",
+    "en": "Fencing whites · Fencing jacket · Foil"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 击剑 白色 外衣 侧拉链 立领 长袖 白色 及膝 击剑裤 吊带 白色 长袜 击剑鞋 网面 面罩 花剑 击剑手套 剑袋",
+    "en": "menswear outfit board fencing whites jacket side zip knee breeches braces white knee socks fencing shoes mask foil glove sword bag"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m434_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m434.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m434.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m434.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m435",
+   "kind": "costume",
+   "code": "MCO-435",
+   "title": {
+    "zh": "马球选手 · 白色长袖Polo · 护膝马靴",
+    "en": "Polo player · White long-sleeve polo · Knee-guard boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 马球 选手 白色 长袖 Polo衫 海军蓝 细线 白色 紧身 骑马裤 深棕 皮革 及膝 护膝 马靴 马球头盔 马球杆 马球 皮手套 皮带",
+    "en": "menswear outfit board polo player white long sleeve polo shirt navy tipping white breeches brown leather knee guard boots polo helmet mallet polo ball gloves belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m435_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m435.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m435.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m435.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m436",
+   "kind": "costume",
+   "code": "MCO-436",
+   "title": {
+    "zh": "冰壶选手 · 红白拼接毛衣 · 冰壶刷",
+    "en": "Curling · Red and white sweater · Broom"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 冰壶 选手 红色 白色 拼接 长袖 针织 毛衣 黑色 直筒 弹性 长裤 冰壶鞋 花岗岩 冰壶 冰壶刷 毛线帽 手套 码表",
+    "en": "menswear outfit board curling red white panelled knit sweater black stretch trousers curling shoes granite stone broom beanie gloves stopwatch"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m436_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m436.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m436.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m436.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m437",
+   "kind": "costume",
+   "code": "MCO-437",
+   "title": {
+    "zh": "浅灰亚麻西装配白亨利 · 春装 · 白色球鞋",
+    "en": "Light grey linen suit with white henley · Spring · White sneakers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 浅灰色 亚麻 单排扣 西装外套 直筒 长裤 套装 白色 长袖 亨利领 棉衫 白色 皮革 球鞋 腕表 托特包 墨镜 口袋巾 皮带",
+    "en": "menswear outfit board spring light grey linen suit white long sleeve henley white leather sneakers watch canvas tote sunglasses pocket square belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m437_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m437.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m437.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m437.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m438",
+   "kind": "costume",
+   "code": "MCO-438",
+   "title": {
+    "zh": "正红皮夹克 · 全黑内搭 · 切尔西靴",
+    "en": "Red leather jacket · All black base · Chelsea boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 正红色 皮革 单排扣 短夹克 黑色 长袖T恤 黑色 直筒 牛仔裤 皮革 切尔西靴 墨镜 腕表 链条 斜背包 皮手套",
+    "en": "menswear outfit board red leather jacket black long sleeve tee black straight jeans black chelsea boots sunglasses watch chain crossbody bag gloves"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m438_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m438.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m438.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m438.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m439",
+   "kind": "costume",
+   "code": "MCO-439",
+   "title": {
+    "zh": "卡其短版风衣 · 春装 · 白色帆布鞋",
+    "en": "Short khaki mac · Spring · White canvas sneakers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 卡其色 短版 单排扣 薄风衣 立领 浅蓝色 长袖 牛津衬衫 白色 直筒 斜纹裤 白色 帆布鞋 腕表 墨镜 托特包 皮带 手帕",
+    "en": "menswear outfit board spring short khaki mac stand collar light blue oxford shirt white chinos white canvas sneakers watch sunglasses tote belt handkerchief"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m439_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m439.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m439.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m439.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m440",
+   "kind": "costume",
+   "code": "MCO-440",
+   "title": {
+    "zh": "淡粉牛津衬衫配石色裤 · 春装 · 麂皮乐福鞋",
+    "en": "Pale pink oxford with stone chinos · Spring · Suede loafers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 淡粉色 长袖 牛津 钮扣领 衬衫 石灰色 直筒 斜纹裤 深棕 麂皮 乐福鞋 腕表 皮带 墨镜 托特包 针织领带",
+    "en": "menswear outfit board spring pale pink button down oxford shirt stone chinos brown suede loafers watch belt sunglasses canvas tote knit tie"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m440_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m440.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m440.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m440.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m441",
+   "kind": "costume",
+   "code": "MCO-441",
+   "title": {
+    "zh": "薄荷绿开领衬衫配白裤 · 春装 · 麂皮乐福鞋",
+    "en": "Mint camp shirt with white trousers · Spring · Suede loafers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 薄荷绿 长袖 棉麻 开领 衬衫 古巴领 白色 直筒 长裤 浅棕 麂皮 乐福鞋 草编帽 墨镜 腕表 编织皮带 托特包",
+    "en": "menswear outfit board spring mint green long sleeve camp collar shirt white trousers tan suede loafers straw hat sunglasses watch woven belt canvas tote"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m441_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m441.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m441.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m441.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m442",
+   "kind": "costume",
+   "code": "MCO-442",
+   "title": {
+    "zh": "浅蓝丹宁夹克配白裤 · 春装 · 白色球鞋",
+    "en": "Light denim jacket with white jeans · Spring · White sneakers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 浅蓝色 水洗 丹宁 夹克 白色 长袖T恤 白色 直筒 牛仔裤 白色 皮革 球鞋 腕表 墨镜 棒球帽 托特包 皮带",
+    "en": "menswear outfit board spring light wash denim jacket white long sleeve tee white jeans white leather sneakers watch sunglasses cap canvas tote belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m442_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m442.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m442.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m442.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m443",
+   "kind": "costume",
+   "code": "MCO-443",
+   "title": {
+    "zh": "淡黄薄开襟衫 · 春装 · 卡其斜纹裤",
+    "en": "Pale yellow cardigan · Spring · Khaki chinos"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 淡黄色 细针 V领 长袖 薄开襟衫 白色 圆领 薄T恤 卡其色 直筒 斜纹裤 白色 帆布鞋 腕表 墨镜 草编包 皮带 手帕",
+    "en": "menswear outfit board spring pale yellow v neck cardigan white tee khaki chinos white canvas sneakers watch sunglasses straw tote belt handkerchief"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m443_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m443.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m443.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m443.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m444",
+   "kind": "costume",
+   "code": "MCO-444",
+   "title": {
+    "zh": "毕业学士服 · 黑色学士袍 · 方帽",
+    "en": "Graduation gown · Black robe · Mortarboard"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 毕业 学士服 黑色 及小腿 学士袍 宽袖 白色 衬衫 深蓝 领带 灰色 直筒 西裤 黑色 皮鞋 方帽 金色 帽穗 垂布 证书 腕表",
+    "en": "menswear outfit board graduation gown black academic robe white shirt navy tie grey trousers black shoes mortarboard gold tassel hood diploma scroll watch"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m444_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m444.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m444.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m444.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m445",
+   "kind": "costume",
+   "code": "MCO-445",
+   "title": {
+    "zh": "新郎浅褐西装 · 白色胸花 · 鼠尾草绿领带",
+    "en": "Groom in tan suit · Boutonniere · Sage tie"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 婚礼 新郎 浅褐色 单排扣 亚麻 羊毛 西装外套 背心 直筒 西装裤 白色 衬衫 鼠尾草绿 丝质 领带 深棕 牛津鞋 胸花 袖扣 腕表 口袋巾",
+    "en": "menswear outfit board groom tan linen wool suit waistcoat white shirt sage silk tie brown oxfords boutonniere cufflinks gold watch white pocket square"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m445_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m445.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m445.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m445.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m446",
+   "kind": "costume",
+   "code": "MCO-446",
+   "title": {
+    "zh": "侍酒师 · 黑色长围裙 · 试酒碟",
+    "en": "Sommelier · Long black apron · Tastevin"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 侍酒师 黑色 合身 背心 白色 长袖 衬衫 黑色 细领结 及踝 长围裙 黑色 直筒 长裤 亮面 皮鞋 试酒碟 红酒 高脚杯 开瓶器 餐巾",
+    "en": "menswear outfit board sommelier black waistcoat white shirt black bow tie long black bistro apron black trousers patent shoes tastevin unlabeled wine bottle wine glass corkscrew napkin"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m446_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m446.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m446.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m446.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m447",
+   "kind": "costume",
+   "code": "MCO-447",
+   "title": {
+    "zh": "法国农夫蓝罩衫 · 蓝色亚麻 · 红色方巾",
+    "en": "French farmer's smock · Blue linen · Red neckerchief"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 法国 农夫 蓝色 亚麻 罩衫 立领 细褶 长袖 黑色 直筒 灯芯绒 长裤 红色 方巾 深棕 木底 皮靴 宽边帽 柳条篮 干草叉 腕表",
+    "en": "menswear outfit board french peasant biaude blue linen smock black corduroy trousers red neckerchief wooden sole leather boots felt hat wicker basket pitchfork watch"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m447_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m447.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m447.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m447.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m448",
+   "kind": "costume",
+   "code": "MCO-448",
+   "title": {
+    "zh": "文艺复兴紧身上衣 · 酒红天鹅绒 · 扁帽",
+    "en": "Renaissance doublet · Burgundy velvet · Flat cap"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 文艺复兴 历史 酒红色 天鹅绒 紧身 短上衣 金扣 开衩袖 白色 细褶 立领 衬衫 黑色 南瓜短裤 紧身长袜 方头 皮鞋 扁帽 羽毛 金链 皮手套 细剑",
+    "en": "menswear outfit board renaissance doublet burgundy velvet slashed sleeves white ruffled shirt black trunk hose opaque black hose square toe shoes flat cap feather gold chain gloves rapier"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m448_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m448.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m448.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m448.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m449",
+   "kind": "costume",
+   "code": "MCO-449",
+   "title": {
+    "zh": "十八世纪绅士 · 深蓝长外套 · 三角帽",
+    "en": "18th-century gentleman · Navy frock coat · Tricorne"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 十八世纪 历史 深蓝色 及膝 长外套 大翻袖 金扣 象牙白 长背心 白色 蕾丝 领巾 米色 及膝 马裤 白色 长袜 扣环 皮鞋 三角帽 怀表 手杖",
+    "en": "menswear outfit board 18th century gentleman navy justaucorps coat cuffs gold buttons ivory long waistcoat lace jabot buff breeches white stockings buckle shoes tricorne hat pocket watch cane"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m449_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m449.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m449.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m449.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m450",
+   "kind": "costume",
+   "code": "MCO-450",
+   "title": {
+    "zh": "武士礼服裃 · 宽肩肩衣 · 及踝袴",
+    "en": "Samurai kamishimo · Winged kataginu · Hakama"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 日本 武士 礼服 裃 深灰蓝色 宽肩 无袖 肩衣 及踝 袴 黑色 长袖 和服 白色 足袋 折扇 短刀 腰带 漆盒",
+    "en": "menswear outfit board samurai kamishimo slate blue winged kataginu hakama black kimono white tabi folding fan short sword lacquer sheath sash lacquer box"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m450_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m450.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m450.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m450.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m451",
+   "kind": "costume",
+   "code": "MCO-451",
+   "title": {
+    "zh": "工地主任 · 橘色反光背心 · 安全帽",
+    "en": "Site manager · Hi-vis vest · Hard hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 工地 主任 橘色 高反光 背心 深蓝色 长袖 工作夹克 卡其色 直筒 工作裤 棕色 钢头 工作靴 白色 安全帽 卷尺 蓝图 工作手套 对讲机",
+    "en": "menswear outfit board site manager orange hi vis vest navy work jacket khaki work trousers brown steel toe boots white hard hat tape measure blueprints work gloves radio"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m451_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m451.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m451.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m451.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m452",
+   "kind": "costume",
+   "code": "MCO-452",
+   "title": {
+    "zh": "猎狐红外套 · 猩红骑马装 · 翻边马靴",
+    "en": "Hunting pink coat · Scarlet riding jacket · Top boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 猎狐 猩红色 单排扣 骑马 猎装 外套 天鹅绒领 铜扣 白色 立领 衬衫 白色 领巾 米色 紧身 骑马裤 黑色 长筒 马靴 翻边 骑士帽 号角 皮手套 马鞭",
+    "en": "menswear outfit board hunting pink scarlet riding coat velvet collar white stock tie buff breeches black top boots velvet riding hat stock pin hunting horn gloves crop"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m452_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m452.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m452.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m452.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m453",
+   "kind": "costume",
+   "code": "MCO-453",
+   "title": {
+    "zh": "上海滩白西装 · 白色长围巾 · 双色牛津鞋",
+    "en": "1930s Shanghai white suit · Long white scarf · Spectator shoes"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 三十年代 上海 白色 双排扣 西装外套 宽翻领 打褶 长裤 黑色 衬衫 白色 长流苏 围巾 黑白 双色 牛津鞋 绅士帽 怀表 皮手套 打火机",
+    "en": "menswear outfit board 1930s shanghai white double breasted suit wide lapels pleated trousers black shirt long white fringed scarf spectator shoes fedora pocket watch gloves lighter"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m453_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m453.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m453.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m453.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m454",
+   "kind": "costume",
+   "code": "MCO-454",
+   "title": {
+    "zh": "森林绿灯芯绒夹克 · 驼色长裤 · 麂皮德比鞋",
+    "en": "Forest green corduroy jacket · Camel trousers · Suede derbies"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 森林绿 宽条 灯芯绒 短夹克 口袋 奶油色 圆领 长袖T恤 驼色 打褶 直筒 长裤 深棕 麂皮 德比鞋 腕表 皮带 墨镜 托特包 毛线帽",
+    "en": "menswear outfit board forest green wide wale corduroy jacket cream long sleeve tee camel pleated trousers brown suede derbies watch belt sunglasses tote beanie"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m454_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m454.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m454.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m454.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m455",
+   "kind": "costume",
+   "code": "MCO-455",
+   "title": {
+    "zh": "蜜桃色亚麻西装 · 白色亚麻衬衫 · 麂皮乐福鞋",
+    "en": "Peach linen suit · White linen shirt · Suede loafers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 蜜桃色 亚麻 单排扣 西装外套 直筒 长裤 套装 白色 长袖 亚麻 衬衫 浅棕 麂皮 乐福鞋 草编帽 墨镜 腕表 编织皮带 口袋巾",
+    "en": "menswear outfit board peach linen suit blazer trousers white linen shirt tan suede loafers straw hat sunglasses gold watch woven belt pocket square"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m455_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m455.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m455.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m455.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m456",
+   "kind": "costume",
+   "code": "MCO-456",
+   "title": {
+    "zh": "浅灰薄风衣 · 春装 · 白色球鞋",
+    "en": "Light grey mac · Spring · White sneakers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 浅灰色 长版 薄风衣 暗扣 白色 长袖T恤 黑色 直筒 长裤 白色 皮革 球鞋 腕表 托特包 墨镜 斜背包 皮带",
+    "en": "menswear outfit board spring light grey long mac white long sleeve tee black trousers white leather sneakers watch leather tote sunglasses crossbody bag belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m456_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m456.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m456.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m456.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m457",
+   "kind": "costume",
+   "code": "MCO-457",
+   "title": {
+    "zh": "卡其同色系 · 长版风衣 · 麂皮切尔西靴",
+    "en": "Khaki tonal · Long mac · Suede Chelsea boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 卡其色 同色系 棉质 长版 风衣 细针 圆领 毛衣 打褶 直筒 长裤 浅棕 麂皮 切尔西靴 腕表 托特包 墨镜 围巾 皮带",
+    "en": "menswear outfit board khaki tonal long cotton mac khaki crewneck sweater pleated trousers tan suede chelsea boots watch tote sunglasses scarf belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m457_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m457.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m457.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m457.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m458",
+   "kind": "costume",
+   "code": "MCO-458",
+   "title": {
+    "zh": "蓝白条纹亚麻衬衫 · 春装 · 海军蓝宽裤",
+    "en": "Blue striped linen shirt · Spring · Navy pleated trousers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 蓝白 粗直条纹 长袖 亚麻 衬衫 海军蓝 高腰 打褶 宽裤 白色 麂皮 乐福鞋 草编帽 墨镜 腕表 编织皮带 托特包",
+    "en": "menswear outfit board spring blue white striped linen shirt navy high waist pleated trousers white suede loafers straw hat sunglasses watch woven belt tote"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m458_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m458.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m458.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m458.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m459",
+   "kind": "costume",
+   "code": "MCO-459",
+   "title": {
+    "zh": "肩披毛衣春日 · 白色牛津衬衫 · 浅蓝毛衣",
+    "en": "Sweater over shoulders · White oxford · Pale blue knit"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 白色 长袖 牛津衬衫 浅蓝色 细针 圆领 毛衣 披肩 石灰色 直筒 斜纹裤 深棕 麂皮 乐福鞋 腕表 墨镜 皮带 托特包 针织领带",
+    "en": "menswear outfit board spring white oxford shirt pale blue sweater over shoulders stone chinos brown suede loafers watch sunglasses belt tote knit tie"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m459_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m459.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m459.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m459.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m460",
+   "kind": "costume",
+   "code": "MCO-460",
+   "title": {
+    "zh": "日式丹前棉袍 · 蓝白格纹 · 宽袖",
+    "en": "Japanese dotera · Padded check robe · Wide sleeves"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 日式 丹前 铺棉 棉袍 深蓝 白色 格纹 宽袖 交领 细腰带 灰色 和服 宽松 长裤 黑色 布鞋 茶杯 竹扇 足袋 手炉",
+    "en": "menswear outfit board japanese dotera padded robe navy white check wide sleeves sash grey kimono loose trousers black cloth shoes tea cup bamboo fan tabi hand warmer"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m460_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m460.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m460.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m460.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m461",
+   "kind": "costume",
+   "code": "MCO-461",
+   "title": {
+    "zh": "哈萨克猎鹰人 · 深红刺绣长外套 · 仿毛尖顶帽",
+    "en": "Kazakh eagle hunter · Red embroidered coat · Fur hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 哈萨克 猎鹰人 传统 深红色 绒面 刺绣 长外套 金色 滚边 皮带 白色 立领 上衣 黑色 长裤 深棕 软皮 长靴 仿毛 尖顶帽 猎鹰手套 鹰头罩 银饰皮带 水壶",
+    "en": "menswear outfit board kazakh eagle hunter red embroidered chapan coat gold trim leather belt white band collar top black trousers soft leather boots faux fox fur tymak hat falconry glove hood silver belt flask"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m461_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m461.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m461.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m461.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m462",
+   "kind": "costume",
+   "code": "MCO-462",
+   "title": {
+    "zh": "萨米民族服 · 宝蓝彩色织带 · 驯鹿皮靴",
+    "en": "Sámi gákti · Royal blue with braid · Reindeer boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 萨米 民族服 宝蓝色 羊毛 长袖 及膝 上衣 红黄绿 彩色 织带 银饰 皮带 黑色 长裤 浅棕 驯鹿皮 翘头靴 四角帽 编织带 骨柄小刀 木杯",
+    "en": "menswear outfit board sami gakti royal blue wool tunic red yellow green braid trim silver belt black trousers reindeer hide boots four winds hat woven bands bone knife guksi cup"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m462_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m462.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m462.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m462.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m463",
+   "kind": "costume",
+   "code": "MCO-463",
+   "title": {
+    "zh": "复古高尔夫灯笼裤 · 菱格纹毛衣 · 双色球鞋",
+    "en": "Vintage golf plus-fours · Argyle sweater · Two-tone shoes"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 复古 高尔夫 米色 菱格纹 V领 毛衣 白色 衬衫 深绿 领带 灰褐色 粗花呢 灯笼裤 菱格纹 长袜 棕白 双色 高尔夫鞋 报童帽 木杆 高尔夫球",
+    "en": "menswear outfit board vintage golf argyle v neck sweater white shirt green tie tweed plus fours argyle knee socks brown white golf shoes newsboy cap hickory clubs golf balls"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m463_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m463.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m463.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m463.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m464",
+   "kind": "costume",
+   "code": "MCO-464",
+   "title": {
+    "zh": "六十年代赛车手 · 白色高领 · 驾驶手套",
+    "en": "1960s racing driver · White turtleneck · Driving gloves"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 六十年代 复古 赛车手 白色 细针 高领 毛衣 浅褐色 麂皮 短夹克 深蓝色 直筒 长裤 深棕 麂皮 驾驶鞋 驾驶手套 飞行墨镜 计时码表 钥匙圈 护目镜",
+    "en": "menswear outfit board 1960s racing driver white turtleneck tan suede jacket navy trousers brown suede driving shoes driving gloves aviator sunglasses chronograph key ring goggles"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m464_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m464.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m464.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m464.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m465",
+   "kind": "costume",
+   "code": "MCO-465",
+   "title": {
+    "zh": "骚莎舞者 · 酒红缎面衬衫 · 亮面舞鞋",
+    "en": "Salsa dancer · Burgundy satin shirt · Patent dance shoes"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 骚莎 舞者 酒红色 缎面 长袖 衬衫 黑色 高腰 直筒 长裤 细皮带 亮面 舞鞋 巴拿马 草帽 金链 腕表 手帕",
+    "en": "menswear outfit board salsa dancer burgundy satin long sleeve shirt black high waist trousers thin belt patent dance shoes panama hat gold chain watch handkerchief"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m465_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m465.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m465.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m465.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m466",
+   "kind": "costume",
+   "code": "MCO-466",
+   "title": {
+    "zh": "牛仔竞技套裤 · 流苏皮套裤 · 套索",
+    "en": "Rodeo chaps · Fringed leather · Lasso"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 牛仔 竞技 浅蓝色 丹宁 西部 衬衫 珍珠按扣 深靛蓝 牛仔裤 深棕 皮革 流苏 套裤 棕色 牛仔靴 牛仔帽 套索 皮带扣 皮手套 方巾",
+    "en": "menswear outfit board rodeo cowboy light blue denim snap shirt indigo jeans brown fringed leather chaps cowboy boots cowboy hat lasso belt buckle gloves bandana"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m466_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m466.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m466.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m466.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m467",
+   "kind": "costume",
+   "code": "MCO-467",
+   "title": {
+    "zh": "肉铺师傅 · 蓝白条纹围裙 · 硬草帽",
+    "en": "Butcher · Blue striped apron · Straw boater"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 肉铺 师傅 白色 长袖 立领 工作外套 蓝白 直条纹 及膝 长围裙 深灰色 直筒 长裤 黑色 工作鞋 硬草帽 磨刀棒 砧板 牛皮纸包 毛巾",
+    "en": "menswear outfit board butcher white work jacket blue white striped apron grey trousers black work shoes straw boater sharpening steel chopping board paper parcel towel"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m467_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m467.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m467.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m467.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m468",
+   "kind": "costume",
+   "code": "MCO-468",
+   "title": {
+    "zh": "裁缝师 · 细条纹背心 · 皮尺",
+    "en": "Tailor · Pinstripe waistcoat · Tape measure"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 裁缝师 灰色 细条纹 背心 白色 长袖 衬衫 袖箍 黑色 细领带 深灰色 打褶 长裤 牛津鞋 皮尺 裁缝剪 针插 划粉 线轴",
+    "en": "menswear outfit board tailor grey pinstripe waistcoat white shirt sleeve garters black skinny tie grey pleated trousers black oxfords tape measure tailor scissors pin cushion chalk thread spools"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m468_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m468.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m468.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m468.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-m469",
+   "kind": "costume",
+   "code": "MCO-469",
+   "title": {
+    "zh": "浅棕麂皮外套配白裤 · 春装 · 沙漠靴",
+    "en": "Tan suede jacket with white trousers · Spring · Desert boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "male",
+     "zh": "男性",
+     "en": "Male"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "男装 穿搭陈列 春装 浅棕色 麂皮 短夹克 白色 长袖T恤 白色 直筒 长裤 浅棕 麂皮 沙漠靴 腕表 墨镜 皮带 托特包 手帕",
+    "en": "menswear outfit board spring tan suede jacket white long sleeve tee white trousers tan suede desert boots gold watch sunglasses belt canvas tote handkerchief"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製男裝穿搭陳列（批次 set11）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-m469_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-m469.webp",
+     "image": "/muse-assets/costume/images/muse-costume-m469.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-m469.jpg"
+    }
+   ]
   }
  ]
 }
