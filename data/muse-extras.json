@@ -456522,6 +456522,2706 @@
      "original": "/muse-assets/costume/originals/muse-costume-m469.jpg"
     }
    ]
+  },
+  {
+   "id": "muse-costume-f564",
+   "kind": "costume",
+   "code": "FCO-564",
+   "title": {
+    "zh": "缅甸筒裙与短上衣 · 象牙白蕾丝 · 翡翠绿",
+    "en": "Burmese htamein · Ivory lace jacket · Emerald silk"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 缅甸 传统 象牙白 蕾丝 长袖 短上衣 翡翠绿 丝质 筒裙 织金边 披肩 绒面 平底鞋 茉莉花 发饰 手镯 耳环 竹编包",
+    "en": "womenswear outfit board burmese htamein ivory lace long sleeve jacket emerald silk wrap skirt gold border shawl velvet flats jasmine hair ornament bangles ruby earrings bamboo bag"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f564_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f564.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f564.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f564.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f565",
+   "kind": "costume",
+   "code": "FCO-565",
+   "title": {
+    "zh": "尼泊尔斜襟上衣 · 赭红色 · 织纹裹身长裙",
+    "en": "Nepali cholo · Ochre red wrap blouse · Woven skirt"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 尼泊尔 传统 赭红色 斜襟 绑带 长袖 上衣 深红 金色 织纹 裹身 长裙 金黄色 披巾 平底鞋 耳饰 玻璃手镯 项链 腰带",
+    "en": "womenswear outfit board nepali gunyu cholo ochre red wrap blouse red gold woven wrap skirt saffron shawl black flats gold earrings glass bangles pendant necklace sash"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f565_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f565.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f565.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f565.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f566",
+   "kind": "costume",
+   "code": "FCO-566",
+   "title": {
+    "zh": "阿富汗刺绣镜片洋装 · 宝蓝色 · 红金刺绣",
+    "en": "Afghan mirror-work dress · Royal blue · Red and gold embroidery"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 阿富汗 传统 宝蓝色 长袖 洋装 红金 刺绣 镜片 宽松 长裤 红色 薄纱 头巾 刺绣 平底鞋 银耳环 银项链 银手镯 手提包",
+    "en": "womenswear outfit board afghan royal blue mirror work embroidered dress trousers red chiffon scarf embroidered flats silver earrings layered necklace bangles embroidered bag"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f566_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f566.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f566.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f566.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f567",
+   "kind": "costume",
+   "code": "FCO-567",
+   "title": {
+    "zh": "土耳其长袍与灯笼裤 · 酒红丝绒 · 金色锦缎",
+    "en": "Ottoman entari · Burgundy velvet robe · Gold shalvar"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 土耳其 传统 酒红色 丝绒 及踝 长袍 金色 滚边 织锦 腰带 象牙白 丝质 上衣 金色 锦缎 灯笼裤 尖头 平底鞋 硬币头饰 耳坠 头巾 铜茶壶",
+    "en": "womenswear outfit board ottoman entari burgundy velvet robe gold trim brocade sash ivory silk blouse gold shalvar trousers pointed flats coin headpiece earrings veil copper teapot"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f567_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f567.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f567.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f567.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f568",
+   "kind": "costume",
+   "code": "FCO-568",
+   "title": {
+    "zh": "尼日利亚蕾丝礼服 · 珊瑚红 · 扇形头巾",
+    "en": "Nigerian aso-ebi · Coral lace · Gele headwrap"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 尼日利亚 传统 珊瑚红 蕾丝 长袖 上衣 缎面 裹身 长裙 金色 中跟鞋 扇形 头巾 珊瑚珠 项链 耳环 串珠 手拿包 手链",
+    "en": "womenswear outfit board nigerian aso ebi coral lace buba blouse satin iro wrap skirt gold heels gele headwrap coral bead necklace earrings beaded clutch bracelet"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f568_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f568.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f568.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f568.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f569",
+   "kind": "costume",
+   "code": "FCO-569",
+   "title": {
+    "zh": "墨西哥特万纳长裙 · 花朵刺绣 · 布花头冠",
+    "en": "Tehuana dress · Floral embroidery · Flower crown"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 墨西哥 特万纳 传统 黑色 丝绒 长袖 方形 刺绣 上衣 花朵 刺绣 长裙 白色 蕾丝 荷叶边 平底鞋 布花 头冠 硬币项链 耳环 披肩 编织包",
+    "en": "womenswear outfit board tehuana mexican black velvet floral embroidered huipil embroidered skirt white lace ruffle black flats flower crown coin necklace earrings rebozo woven bag"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f569_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f569.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f569.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f569.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f570",
+   "kind": "costume",
+   "code": "FCO-570",
+   "title": {
+    "zh": "巴西巴伊亚白衣 · 白色蕾丝 · 多层长裙",
+    "en": "Brazilian baiana · White lace · Tiered skirt"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 巴西 巴伊亚 传统 白色 蕾丝 长袖 宽松 上衣 镂空 刺绣 多层 大圆 长裙 白色 平底鞋 缠头巾 串珠 项链 手镯 披肩 草编篮",
+    "en": "womenswear outfit board brazilian baiana white lace eyelet blouse tiered lace full skirt white flats head wrap beaded necklaces bangles lace shawl straw basket"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f570_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f570.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f570.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f570.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f571",
+   "kind": "costume",
+   "code": "FCO-571",
+   "title": {
+    "zh": "拓荒草原洋装 · 浅蓝碎花 · 白色围裙",
+    "en": "Prairie pioneer dress · Blue calico · White apron"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 拓荒 草原 浅蓝色 白色 碎花 棉质 长袖 长洋装 高领 白色 围裙 深棕 绑带 短靴 遮阳帽 柳条篮 蕾丝手帕 剪刀 披肩",
+    "en": "womenswear outfit board prairie pioneer pale blue calico long sleeve dress high neck white apron brown lace up boots bonnet wicker basket lace handkerchief scissors wool shawl"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f571_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f571.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f571.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f571.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f572",
+   "kind": "costume",
+   "code": "FCO-572",
+   "title": {
+    "zh": "威尔士传统服 · 红色短外套 · 黑色高帽",
+    "en": "Welsh costume · Red bedgown · Tall black hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 威尔士 传统 红色 羊毛 长袖 短外套 黑白 小格纹 羊毛 长裙 白色 围裙 红色 披肩 黑色 扣带 皮鞋 高筒帽 蕾丝帽套 柳条篮 手套",
+    "en": "womenswear outfit board welsh traditional red bedgown jacket black white check wool skirt white apron red shawl buckle shoes tall black hat lace cap wicker basket gloves"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f572_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f572.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f572.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f572.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f573",
+   "kind": "costume",
+   "code": "FCO-573",
+   "title": {
+    "zh": "荷兰传统服 · 红白条纹裙 · 蕾丝尖角帽",
+    "en": "Dutch costume · Red striped skirt · Lace cap"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 荷兰 传统 黑色 长袖 上衣 红色 花布 胸片 红白 直条纹 宽裙 蓝色 围裙 黑色 平底鞋 蕾丝 尖角帽 珊瑚项链 木鞋 手帕 胸针",
+    "en": "womenswear outfit board dutch volendam black blouse red floral bib red white striped skirt blue apron black flats lace winged cap coral necklace wooden clogs handkerchief brooch"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f573_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f573.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f573.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f573.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f574",
+   "kind": "costume",
+   "code": "FCO-574",
+   "title": {
+    "zh": "葡萄牙米纽传统服 · 正红刺绣裙 · 金色心形坠子",
+    "en": "Portuguese Minho costume · Red embroidered skirt · Gold filigree heart"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 葡萄牙 米纽 传统 白色 亚麻 上衣 黑色 刺绣 背心 正红色 宽裙 彩色 刺绣 围裙 平底鞋 金色 花丝 心形 项链 头巾 耳坠 刺绣口袋",
+    "en": "womenswear outfit board portuguese minho costume white linen blouse black embroidered vest red embroidered skirt apron black flats gold filigree heart necklace chains headscarf earrings pocket"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f574_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f574.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f574.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f574.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f575",
+   "kind": "costume",
+   "code": "FCO-575",
+   "title": {
+    "zh": "阿尔萨斯传统服 · 正红长裙 · 黑色大蝴蝶结头饰",
+    "en": "Alsatian costume · Red skirt · Big black bow headdress"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 阿尔萨斯 传统 黑色 长袖 上衣 正红色 羊毛 宽裙 黑色 丝绒 刺绣 胸片 白色 蕾丝 围裙 扣带 皮鞋 大蝴蝶结 头饰 流苏 披肩 银十字 蕾丝手套",
+    "en": "womenswear outfit board alsatian costume black blouse red wool skirt black velvet embroidered bodice white lace apron buckle shoes large black bow headdress fringed shawl silver cross lace gloves"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f575_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f575.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f575.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f575.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f576",
+   "kind": "costume",
+   "code": "FCO-576",
+   "title": {
+    "zh": "匈牙利马蒂奥刺绣 · 玫瑰刺绣围裙 · 红色短靴",
+    "en": "Hungarian Matyó embroidery · Rose apron · Red boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 匈牙利 马蒂奥 传统 白色 宽袖 亚麻 上衣 黑色 百褶 长裙 玫瑰 刺绣 围裙 红色 软皮 短靴 刺绣头巾 珊瑚项链 手提包 耳环 披肩",
+    "en": "womenswear outfit board hungarian matyo white wide sleeve blouse black pleated skirt rose embroidered apron red soft boots embroidered headscarf coral necklace bag earrings fringed shawl"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f576_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f576.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f576.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f576.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f577",
+   "kind": "costume",
+   "code": "FCO-577",
+   "title": {
+    "zh": "波兰条纹羊毛裙 · 多色直条纹 · 刺绣背心",
+    "en": "Łowicz striped skirt · Multicolour stripes · Embroidered vest"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 波兰 罗维奇 传统 白色 亚麻 上衣 红色 刺绣 黑色 丝绒 背心 多色 直条纹 羊毛 长裙 软皮 长靴 珊瑚项链 头巾 条纹 围裙 耳环 剪纸",
+    "en": "womenswear outfit board polish lowicz white linen blouse red embroidery black velvet vest multicolour striped wool skirt black soft boots coral necklace floral headscarf striped apron earrings paper cut"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f577_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f577.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f577.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f577.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f578",
+   "kind": "costume",
+   "code": "FCO-578",
+   "title": {
+    "zh": "希腊阿玛莉亚服 · 宝蓝丝绒外套 · 红色流苏小圆帽",
+    "en": "Greek Amalia costume · Blue velvet jacket · Red fez"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 希腊 阿玛莉亚 传统 宝蓝色 丝绒 短外套 金色 刺绣 白色 丝质 上衣 浅蓝色 丝质 长裙 红色 流苏 小圆帽 平底鞋 硬币项链 耳坠 手帕 腰带",
+    "en": "womenswear outfit board greek amalia costume royal blue velvet gold embroidered jacket white silk blouse pale blue silk skirt red tasselled fez black flats coin necklace earrings handkerchief embroidered belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f578_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f578.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f578.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f578.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f579",
+   "kind": "costume",
+   "code": "FCO-579",
+   "title": {
+    "zh": "格鲁吉亚传统长礼服 · 象牙白 · 垂袖",
+    "en": "Georgian kartuli dress · Ivory · Hanging sleeves"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 格鲁吉亚 传统 象牙白 丝质 及地 长礼服 垂袖 金色 刺绣 腰带 白色 缎面 平底鞋 头纱 刺绣圆帽 珍珠项链 耳坠",
+    "en": "womenswear outfit board georgian kartuli ivory silk gown hanging sleeves gold embroidered panel belt white satin flats long veil embroidered kopi cap pearl necklace earrings"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f579_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f579.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f579.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f579.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f580",
+   "kind": "costume",
+   "code": "FCO-580",
+   "title": {
+    "zh": "哈萨克新娘服 · 正红丝绒 · 尖顶新娘帽",
+    "en": "Kazakh bridal costume · Red velvet · Saukele hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 哈萨克 传统 新娘服 正红色 丝绒 长袖 及地 长洋装 荷叶边 深红 刺绣 背心 银扣 刺绣 平底鞋 尖顶 新娘帽 头纱 银胸饰 银手镯 银耳坠",
+    "en": "womenswear outfit board kazakh bridal red velvet long sleeve gown tiered ruffles embroidered velvet vest silver clasps embroidered flats saukele tall hat veil silver breastplate bangles drop earrings"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f580_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f580.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f580.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f580.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f581",
+   "kind": "costume",
+   "code": "FCO-581",
+   "title": {
+    "zh": "伊卡特纹长洋装 · 粉紫黄丝绸 · 刺绣背心",
+    "en": "Ikat silk dress · Pink, purple and yellow · Embroidered vest"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 乌兹别克 传统 伊卡特 粉红 紫 黄 丝绸 长袖 长洋装 深紫色 丝绒 刺绣 背心 金色 平底鞋 刺绣 小圆帽 耳坠 手镯 头巾 茶碗",
+    "en": "womenswear outfit board uzbek ikat silk long sleeve maxi dress pink purple yellow embroidered velvet vest gold flats embroidered skullcap drop earrings bangles silk headscarf tea bowl"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f581_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f581.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f581.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f581.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f582",
+   "kind": "costume",
+   "code": "FCO-582",
+   "title": {
+    "zh": "清代旗装 · 浅蓝缎面 · 花盆底鞋",
+    "en": "Qing-era Manchu robe · Pale blue satin · Platform shoes"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 清代 旗装 浅蓝色 缎面 及踝 长袍 立领 右衽 大襟 宽袖口 黑色 花边 花蝶 刺绣 花盆底鞋 两把头 头饰 手绢 玉镯 护甲 荷包",
+    "en": "womenswear outfit board qing dynasty manchu robe pale blue satin embroidered butterflies black trim cuffs flowerpot platform shoes liangbatou headdress handkerchief jade bangle nail guards pouch"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f582_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f582.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f582.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f582.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f583",
+   "kind": "costume",
+   "code": "FCO-583",
+   "title": {
+    "zh": "爱德华时代步行套装 · 灰绿羊毛 · 羽毛大帽",
+    "en": "Edwardian walking suit · Sage wool · Feather hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 爱德华时代 历史 灰绿色 羊毛 合身 短外套 盘花扣 A字 长裙 白色 高领 蕾丝 衬衫 绑带 短靴 羽毛 大帽 长手套 阳伞 胸针 手提包",
+    "en": "womenswear outfit board edwardian walking suit sage wool fitted jacket frogging a line skirt white high neck lace blouse lace up boots feather hat long gloves parasol brooch handbag"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f583_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f583.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f583.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f583.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f584",
+   "kind": "costume",
+   "code": "FCO-584",
+   "title": {
+    "zh": "五十年代新风貌套装 · 象牙白收腰外套 · 黑色圆裙",
+    "en": "1950s New Look suit · Ivory nipped jacket · Black full skirt"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 五十年代 复古 新风貌 象牙白 收腰 短外套 黑色 大圆 百褶裙 黑色 裤袜 尖头 高跟鞋 宽边帽 短手套 珍珠项链 漆皮 手提包",
+    "en": "womenswear outfit board 1950s new look ivory nipped waist bar jacket black full pleated midi skirt black tights pointed heels wide brim hat short gloves pearl necklace patent handbag"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f584_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f584.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f584.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f584.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f585",
+   "kind": "costume",
+   "code": "FCO-585",
+   "title": {
+    "zh": "九十年代碎花洋装配格纹衬衫 · 深绿碎花 · 马丁靴",
+    "en": "1990s floral dress with flannel · Green floral · Combat boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 九十年代 复古 垃圾摇滚 深绿 小碎花 长袖 长洋装 红黑 格纹 法兰绒 衬衫 黑色 皮革 绑带 短靴 毛线帽 项链 后背包 腕表 发带",
+    "en": "womenswear outfit board 1990s grunge green floral long sleeve maxi dress red black flannel shirt black lace up boots beanie necklace canvas backpack watch velvet headband"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f585_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f585.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f585.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f585.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f586",
+   "kind": "costume",
+   "code": "FCO-586",
+   "title": {
+    "zh": "Y2K天鹅绒运动套装 · 粉红色 · 厚底球鞋",
+    "en": "Y2K velour tracksuit · Pink · Platform sneakers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 Y2K 千禧 粉红色 天鹅绒 拉链 短版 运动外套 喇叭 运动长裤 白色 长袖 上衣 白色 厚底 球鞋 小方墨镜 项链 肩包 发夹 翻盖手机",
+    "en": "womenswear outfit board y2k pink velour cropped zip track jacket flared track pants white long sleeve top white platform sneakers small sunglasses necklace baguette bag hair clips flip phone"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f586_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f586.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f586.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f586.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f587",
+   "kind": "costume",
+   "code": "FCO-587",
+   "title": {
+    "zh": "蝴蝶结甜美风 · 奶油开襟 · 浅粉缎面长裙",
+    "en": "Coquette bows · Cream cardigan · Blush satin skirt"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 蝴蝶结 甜美风 奶油色 细针 长袖 开襟 毛衣 粉红 缎带 浅粉红 缎面 长裙 奶油色 系带 平底鞋 发饰 珍珠耳环 蕾丝 手提包 手链",
+    "en": "womenswear outfit board coquette cream cardigan pink satin bow closures blush satin maxi skirt ribbon flats hair bows pearl earrings lace bag ribbon pearl bracelet"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f587_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f587.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f587.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f587.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f588",
+   "kind": "costume",
+   "code": "FCO-588",
+   "title": {
+    "zh": "复古护理师 · 浅蓝制服洋装 · 白色围裙",
+    "en": "Vintage nurse · Pale blue uniform · White apron"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 复古 护理师 浅蓝色 长袖 制服 洋装 白色 翻领 白色 围裙 白色 裤袜 白色 低跟鞋 护士帽 怀表 口罩 披肩",
+    "en": "womenswear outfit board vintage nurse pale blue long sleeve uniform dress white collar cuffs white pinafore apron white tights white low heels nurse cap fob watch cloth mask cape"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f588_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f588.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f588.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f588.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f589",
+   "kind": "costume",
+   "code": "FCO-589",
+   "title": {
+    "zh": "五十年代餐馆服务生 · 浅粉制服 · 荷叶边围裙",
+    "en": "1950s diner waitress · Pink uniform · Ruffled apron"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 五十年代 复古 餐馆 服务生 浅粉红 长袖 制服 洋装 白色 翻领 白色 荷叶边 围裙 白色 裤袜 马鞍鞋 纸帽 点菜本 奶昔杯 手帕 腕表",
+    "en": "womenswear outfit board 1950s diner waitress pink long sleeve uniform dress white collar ruffled apron white tights saddle shoes paper hat order pad milkshake glass handkerchief watch"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f589_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f589.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f589.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f589.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f590",
+   "kind": "costume",
+   "code": "FCO-590",
+   "title": {
+    "zh": "研究员白袍 · 浅灰高领 · 乐福鞋",
+    "en": "Lab researcher · White lab coat · Loafers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 研究员 科学家 白色 及膝 长袖 实验 白袍 浅灰色 细针 高领 毛衣 深灰色 直筒 长裤 黑色 皮革 乐福鞋 护目镜 烧瓶 细框眼镜 腕表 笔记本",
+    "en": "womenswear outfit board scientist researcher white lab coat light grey turtleneck grey trousers black loafers safety goggles glass flask glasses watch notebook pen"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f590_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f590.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f590.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f590.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f591",
+   "kind": "costume",
+   "code": "FCO-591",
+   "title": {
+    "zh": "三十年代女飞行员 · 皮革飞行夹克 · 马裤长靴",
+    "en": "1930s aviatrix · Leather flight jacket · Jodhpurs and boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 三十年代 复古 女飞行员 深棕色 皮革 飞行夹克 羊毛领 奶油色 衬衫 丝巾 卡其色 马裤 及膝 绑带 长靴 飞行帽 护目镜 长丝巾 飞行腕表 皮手套",
+    "en": "womenswear outfit board 1930s aviatrix brown leather flight jacket shearling collar cream shirt silk scarf khaki jodhpurs lace up knee boots leather flying helmet goggles white silk scarf pilot watch gloves"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f591_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f591.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f591.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f591.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f592",
+   "kind": "costume",
+   "code": "FCO-592",
+   "title": {
+    "zh": "米色短版风衣配白宽裤 · 春装 · 乐福鞋",
+    "en": "Short beige trench with white trousers · Spring · Loafers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 米色 短版 双排扣 薄风衣 腰带 白色 细针 圆领 长袖 薄上衣 白色 高腰 直筒 宽裤 裸杏色 麂皮 乐福鞋 草编包 腕表 丝巾 墨镜 珍珠耳环",
+    "en": "womenswear outfit board spring beige cropped trench coat belted white fine knit top white high waist wide trousers nude suede loafers straw tote watch silk scarf sunglasses pearl earrings"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f592_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f592.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f592.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f592.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f593",
+   "kind": "costume",
+   "code": "FCO-593",
+   "title": {
+    "zh": "粉彩碎花雪纺长洋装 · 春装 · 草帽",
+    "en": "Pastel floral chiffon maxi · Spring · Straw hat"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 白底 粉红 淡黄 浅蓝 小花 雪纺 长袖 长洋装 V领 细绑带 淡粉色 缎面 尖头 平底鞋 草帽 编织 肩包 珍珠耳环 开襟 针织衫 手链",
+    "en": "womenswear outfit board spring pastel floral chiffon long sleeve maxi dress tie waist blush satin pointed flats straw hat woven bag pearl earrings light cardigan bracelet"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f593_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f593.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f593.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f593.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f594",
+   "kind": "costume",
+   "code": "FCO-594",
+   "title": {
+    "zh": "天空蓝条纹衬衫洋装 · 春装 · 白色平底鞋",
+    "en": "Sky blue striped shirt dress · Spring · White flats"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 天空蓝 白色 细直条纹 长袖 棉质 衬衫式 长洋装 布腰带 白色 皮革 尖头 平底鞋 托特包 腕表 墨镜 贝壳耳环 丝巾",
+    "en": "womenswear outfit board spring sky blue white striped long sleeve cotton shirt dress belted white pointed flats canvas tote watch sunglasses shell earrings silk scarf"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f594_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f594.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f594.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f594.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f595",
+   "kind": "costume",
+   "code": "FCO-595",
+   "title": {
+    "zh": "全白亚麻春装 · 亚麻西装外套 · 穆勒鞋",
+    "en": "All-white linen · Spring · Linen blazer"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 全白 白色 亚麻 单排扣 宽松 西装外套 细针 圆领 薄上衣 亚麻 高腰 宽裤 包头 穆勒鞋 草编包 腕表 圈形耳环 墨镜 发带",
+    "en": "womenswear outfit board spring all white linen blazer fine knit top linen wide trousers white closed mules straw tote watch hoop earrings sunglasses headband"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f595_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f595.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f595.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f595.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f596",
+   "kind": "costume",
+   "code": "FCO-596",
+   "title": {
+    "zh": "浅蓝亚麻衬衫配白长裙 · 春装 · 编织平底鞋",
+    "en": "Blue linen shirt with white tiered maxi · Spring · Woven flats"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 浅蓝色 亚麻 长袖 宽松 衬衫 白色 棉质 及踝 层次 长裙 棕色 编织 平底鞋 草编篮 腕表 贝壳项链 条纹 丝巾 墨镜",
+    "en": "womenswear outfit board spring light blue linen shirt white tiered cotton maxi skirt woven leather flats straw basket bag watch shell necklace striped scarf sunglasses"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f596_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f596.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f596.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f596.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f597",
+   "kind": "costume",
+   "code": "FCO-597",
+   "title": {
+    "zh": "丹宁衬衫长洋装 · 中蓝丹宁 · 绑带短靴",
+    "en": "Denim shirt maxi dress · Mid blue · Lace-up boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 丹宁 衬衫式 长洋装 中蓝色 长袖 布腰带 银色 按扣 深棕 皮革 绑带 短靴 毛毡帽 斜背包 绿松石 手环 方巾 腕表",
+    "en": "womenswear outfit board mid blue denim long sleeve shirt maxi dress belted snap buttons brown lace up boots felt hat crossbody bag turquoise cuff bandana watch"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f597_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f597.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f597.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f597.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f598",
+   "kind": "costume",
+   "code": "FCO-598",
+   "title": {
+    "zh": "鹅黄开襟配白百褶长裙 · 春装 · 玛莉珍鞋",
+    "en": "Butter yellow cardigan with white pleated maxi · Spring · Mary Janes"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 鹅黄色 细针 V领 长袖 薄开襟衫 珍珠扣 白色 及踝 百褶 长裙 白色 皮革 玛莉珍 平底鞋 编织包 珍珠耳环 腕表 发带 丝巾",
+    "en": "womenswear outfit board spring butter yellow v neck cardigan pearl buttons white pleated maxi skirt white mary jane flats woven bag pearl earrings watch headband silk scarf"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f598_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f598.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f598.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f598.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f599",
+   "kind": "costume",
+   "code": "FCO-599",
+   "title": {
+    "zh": "薄荷绿西装配白宽裤 · 春装 · 白色乐福鞋",
+    "en": "Mint blazer with white trousers · Spring · White loafers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 薄荷绿 单排扣 合身 西装外套 白色 圆领 长袖 薄上衣 白色 高腰 直筒 宽裤 白色 皮革 乐福鞋 手提包 腕表 耳环 墨镜 细皮带",
+    "en": "womenswear outfit board spring mint green tailored blazer white long sleeve top white high waist wide trousers white leather loafers handbag watch earrings sunglasses belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f599_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f599.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f599.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f599.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f600",
+   "kind": "costume",
+   "code": "FCO-600",
+   "title": {
+    "zh": "西装背心套装 · 炭灰细条纹 · 尖头高跟鞋",
+    "en": "Waistcoat suit · Charcoal pinstripe · Pointed heels"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 炭灰色 细条纹 V领 西装背心 高腰 直筒 宽裤 黑色 细针 长袖 贴身 上衣 尖头 高跟鞋 腕表 手提包 项链 细框眼镜 细皮带",
+    "en": "womenswear outfit board charcoal pinstripe waistcoat matching wide trousers black fitted long sleeve top pointed heels watch handbag necklace glasses belt"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f600_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f600.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f600.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f600.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f601",
+   "kind": "costume",
+   "code": "FCO-601",
+   "title": {
+    "zh": "白衬衫黑长裙 · 经典 · 尖头平底鞋",
+    "en": "White shirt and black maxi skirt · Classic · Pointed flats"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 白色 长袖 棉质 衬衫 黑色 高腰 及踝 A字 长裙 细皮带 黑色 皮革 尖头 平底鞋 腕表 珍珠耳环 托特包 墨镜",
+    "en": "womenswear outfit board classic white cotton shirt black high waist a line maxi skirt thin belt pointed black flats watch pearl earrings leather tote sunglasses"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f601_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f601.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f601.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f601.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f602",
+   "kind": "costume",
+   "code": "FCO-602",
+   "title": {
+    "zh": "丝质睡衣套装 · 浅粉红 · 丝绒室内鞋",
+    "en": "Silk pyjama set · Blush pink · Velvet slippers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 居家 浅粉红色 丝质 长袖 睡衣 白色 滚边 翻领 宽松 长裤 丝绒 室内鞋 眼罩 茶杯 精装书 晨袍 珍珠发夹",
+    "en": "womenswear outfit board blush pink silk pyjama set piped collar shirt wide trousers velvet slippers silk eye mask tea cup hardcover book robe pearl clips"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f602_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f602.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f602.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f602.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f603",
+   "kind": "costume",
+   "code": "FCO-603",
+   "title": {
+    "zh": "和风罩衫配宽裤 · 深蓝白花 · 帆布鞋",
+    "en": "Kimono jacket with wide trousers · Indigo print · Canvas sneakers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 和风 深蓝底 白色 花纹 长袖 罩衫 前开 宽袖 白色 长袖T恤 深蓝色 直筒 宽裤 白色 帆布鞋 竹编包 腕表 丝巾 木发簪 托特包",
+    "en": "womenswear outfit board indigo floral kimono jacket white long sleeve tee navy wide trousers white canvas sneakers bamboo bag watch silk scarf hairpin canvas tote"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f603_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f603.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f603.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f603.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f604",
+   "kind": "costume",
+   "code": "FCO-604",
+   "title": {
+    "zh": "三十年代宽裤 · 奶油丝质衬衫 · 双色牛津鞋",
+    "en": "1930s wide trousers · Cream silk shirt · Two-tone oxfords"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 三十年代 复古 奶油色 长袖 丝质 衬衫 大尖领 驼色 高腰 打褶 宽裤 深棕 双色 牛津鞋 绅士帽 腕表 细皮带 圆框墨镜 手拿包",
+    "en": "womenswear outfit board 1930s cream silk blouse pointed collar camel high waist pleated wide leg trousers two tone oxfords fedora watch thin belt round sunglasses clutch"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f604_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f604.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f604.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f604.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f605",
+   "kind": "costume",
+   "code": "FCO-605",
+   "title": {
+    "zh": "摄政时期高腰长裙 · 白色棉纱 · 浅蓝短外套",
+    "en": "Regency empire gown · White muslin · Blue spencer"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 摄政时期 历史 白色 细棉纱 长袖 高腰 及地 长裙 方领 蕾丝 浅蓝色 短版 外套 白色 缎面 平底鞋 草编软帽 长手套 珍珠项链 阳伞 手提袋",
+    "en": "womenswear outfit board regency empire waist white muslin long sleeve gown pale blue spencer jacket white satin slippers ribbon bonnet long gloves pearl necklace parasol reticule"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f605_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f605.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f605.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f605.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f606",
+   "kind": "costume",
+   "code": "FCO-606",
+   "title": {
+    "zh": "文艺复兴长礼服 · 深绿天鹅绒 · 开衩袖",
+    "en": "Renaissance gown · Green velvet · Slashed sleeves"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 文艺复兴 历史 深绿色 天鹅绒 及地 长礼服 方领 开衩袖 金色 缎面 内衬 金色 链带 腰饰 绒面 平底鞋 珍珠发网 红宝石 项链 指环 羽毛扇",
+    "en": "womenswear outfit board renaissance gown forest green velvet square neckline slashed sleeves gold satin lining girdle chain velvet slippers pearl caul ruby pendant rings feather fan"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f606_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f606.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f606.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f606.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f607",
+   "kind": "costume",
+   "code": "FCO-607",
+   "title": {
+    "zh": "中世纪长裙 · 酒红长裙配深蓝罩袍 · 软皮短靴",
+    "en": "Medieval kirtle · Burgundy with blue surcoat · Soft boots"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 中世纪 历史 酒红色 羊毛 及地 长裙 长袖 系带 深蓝色 无袖 长罩袍 棕色 皮革 腰带 深棕 软皮 短靴 亚麻头巾 钱袋 念珠 铜镜",
+    "en": "womenswear outfit board medieval burgundy wool kirtle laced neckline blue sideless surcoat leather girdle soft leather boots linen wimple coin purse wooden beads bronze mirror"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f607_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f607.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f607.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f607.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f608",
+   "kind": "costume",
+   "code": "FCO-608",
+   "title": {
+    "zh": "条纹衬衫配卡其长裙 · 蓝白细条纹 · 乐福鞋",
+    "en": "Striped shirt with khaki maxi · Blue pinstripe · Loafers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 蓝白 细直条纹 长袖 棉质 衬衫 卡其色 高腰 及踝 A字 长裙 深棕 细皮带 皮革 乐福鞋 草编包 腕表 墨镜 耳环",
+    "en": "womenswear outfit board blue white pinstripe cotton shirt khaki high waist a line maxi skirt brown belt leather loafers straw tote watch sunglasses earrings"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f608_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f608.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f608.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f608.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f609",
+   "kind": "costume",
+   "code": "FCO-609",
+   "title": {
+    "zh": "蜜桃针织配奶油宽裤 · 春装 · 尖头平底鞋",
+    "en": "Peach knit with cream trousers · Spring · Pointed flats"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 蜜桃色 细针 圆领 长袖 薄针织 上衣 奶油色 高腰 打褶 宽裤 裸杏色 麂皮 尖头 平底鞋 手提包 腕表 珍珠耳环 丝巾 手链",
+    "en": "womenswear outfit board spring peach fine knit long sleeve top cream high waist pleated wide trousers nude suede pointed flats handbag watch pearl earrings silk scarf bracelet"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f609_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f609.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f609.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f609.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f610",
+   "kind": "costume",
+   "code": "FCO-610",
+   "title": {
+    "zh": "淡紫缎面衬衫配白长裙 · 春装 · 白色平底鞋",
+    "en": "Lilac satin shirt with white maxi skirt · Spring · White flats"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 淡紫色 缎面 长袖 衬衫 宽松 白色 高腰 及踝 A字 长裙 白色 皮革 尖头 平底鞋 编织包 腕表 紫水晶 耳环 细皮带 墨镜",
+    "en": "womenswear outfit board spring lilac satin long sleeve shirt white high waist a line maxi skirt white pointed flats woven tote watch amethyst earrings belt sunglasses"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f610_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f610.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f610.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f610.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f611",
+   "kind": "costume",
+   "code": "FCO-611",
+   "title": {
+    "zh": "珊瑚粉长西装配白裤 · 春装 · 白色球鞋",
+    "en": "Coral long blazer with white trousers · Spring · White sneakers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 珊瑚粉 长版 单排扣 西装外套 白色 长袖 薄T恤 白色 直筒 长裤 白色 皮革 球鞋 托特包 腕表 圈形耳环 墨镜 丝巾",
+    "en": "womenswear outfit board spring coral pink long blazer white long sleeve tee white straight trousers white leather sneakers canvas tote watch hoop earrings sunglasses silk scarf"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f611_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f611.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f611.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f611.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f612",
+   "kind": "costume",
+   "code": "FCO-612",
+   "title": {
+    "zh": "淡黄长版薄风衣配白裤 · 春装 · 白色乐福鞋",
+    "en": "Pale yellow long trench with white trousers · Spring · White loafers"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 淡黄色 长版 薄风衣 双排扣 腰带 白色 细针 圆领 薄上衣 白色 直筒 长裤 白色 皮革 乐福鞋 草编包 腕表 墨镜 细皮带 珍珠耳环",
+    "en": "womenswear outfit board spring pale yellow long light trench coat white fine knit top white straight trousers white loafers straw tote watch sunglasses belt pearl earrings"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f612_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f612.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f612.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f612.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muse-costume-f613",
+   "kind": "costume",
+   "code": "FCO-613",
+   "title": {
+    "zh": "樱花粉百褶长裙配白针织 · 春装 · 尖头平底鞋",
+    "en": "Cherry blossom pleated maxi with white knit · Spring · Pointed flats"
+   },
+   "category": {
+    "id": "outfit-board",
+    "zh": "穿搭陈列",
+    "en": "Outfit boards"
+   },
+   "series": {
+    "zh": "服装参考",
+    "en": "Costume reference"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "female",
+     "zh": "女性",
+     "en": "Female"
+    },
+    {
+     "id": "photo",
+     "zh": "写实",
+     "en": "Photographic"
+    }
+   ],
+   "keywords": {
+    "zh": "女装 穿搭陈列 春装 白色 细针 圆领 长袖 薄针织 上衣 樱花粉 缎面 及踝 百褶 长裙 白色 皮革 尖头 平底鞋 手提包 珍珠耳环 腕表 发夹 蕾丝手帕",
+    "en": "womenswear outfit board spring white fine knit long sleeve top cherry blossom pink satin pleated maxi skirt white pointed flats handbag pearl earrings watch hair clip lace handkerchief"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "OpenAI GPT Image（ChatGPT）",
+    "created": "2026-11-29",
+    "note": "Muse 自製女裝穿搭陳列（批次 set12）：中央隱形人整套穿搭、左欄衣物、右欄配件，淺灰無縫背景；逐張放大檢查過沒有皮膚、布標、文字與標誌"
+   },
+   "variants": [
+    {
+     "id": "muse-costume-f613_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/costume/thumbnails/muse-costume-f613.webp",
+     "image": "/muse-assets/costume/images/muse-costume-f613.webp",
+     "original": "/muse-assets/costume/originals/muse-costume-f613.jpg"
+    }
+   ]
   }
  ]
 }
