@@ -8,6 +8,14 @@ import type { ImageReference } from './generation';
 import { hairColorName } from './hair-colors';
 import { isDepthVariant } from './pose-depth';
 import type { Kind, Lang } from './types';
+import {
+  defaultShot,
+  lensOffStyles,
+  shotOption,
+  shotOverridesPoseCamera,
+  textureOptions,
+} from './shot-options';
+import type { ShotSettings } from './shot-options';
 
 export const aspectKeys = ['portrait', 'square', 'landscape'] as const;
 export type Aspect = (typeof aspectKeys)[number];
@@ -77,6 +85,21 @@ const promptCopy = {
     avoid:
       'Avoid: text, logos, watermarks, borders, collages, split screens, extra views or extra people. Do not reproduce the reference sheet itself.',
     notes: (notes: string) => `Additional notes: ${notes}`,
+    // 表情與鏡頭（2026-12-01）
+    lineArtFree:
+      'Line-art mannequin. Use only the body pose, weight balance and hand gestures; camera height and framing follow the CAMERA line below. Do not draw mannequin lines or joints.',
+    depthFree:
+      'Depth map of a body pose (brighter areas are closer to the camera). Use only the pose and overlapping limbs; camera height and framing follow the CAMERA line below. Do not copy the grayscale look or the dark background.',
+    studioNoLight: 'Style: polished studio fashion photography.',
+    shotLabel: { expression: 'EXPRESSION', camera: 'CAMERA', light: 'LIGHT', color: 'COLOR' },
+    keepFace: 'Change only the expression; the face design stays the same.',
+    poseCamera: 'camera height and framing follow the pose panel',
+    heightFromPose: 'camera height as in the pose panel',
+    framingFromPose: 'framing as in the pose panel',
+    notSelfie: 'shot by another person, not a selfie',
+    sharp: 'face in sharp focus',
+    line: (label: string, text: string) => `${label}: ${text}.`,
+    list: '; ',
     join: ' ',
   },
   zh: {
@@ -120,6 +143,20 @@ const promptCopy = {
     },
     avoid: '避免：文字、标志、水印、边框、拼贴、分割画面、多余的视角或多余的人物。不要重现参考图卡本身。',
     notes: (notes: string) => `补充说明：${notes}`,
+    // 表情与镜头（2026-12-01）
+    lineArtFree: '人偶线稿。只采用身体姿势、重心与手势；拍摄高度与取景依下方「镜头」那行。不要画出人偶线条或关节。',
+    depthFree:
+      '身体姿势的深度图（越亮越靠近镜头）。只采用姿势与肢体前后关系；拍摄高度与取景依下方「镜头」那行。不要照搬灰阶效果或深色背景。',
+    studioNoLight: '画风：精致的影棚时尚摄影。',
+    shotLabel: { expression: '表情', camera: '镜头', light: '光线', color: '色调' },
+    keepFace: '只改变表情，人物设计保持不变。',
+    poseCamera: '拍摄高度与取景跟随姿势图',
+    heightFromPose: '拍摄高度同姿势图',
+    framingFromPose: '取景同姿势图',
+    notSelfie: '由他人拍摄，不是自拍',
+    sharp: '脸部清晰对焦',
+    line: (label: string, text: string) => `${label}：${text}。`,
+    list: '；',
     join: '',
   },
   tw: {
@@ -163,6 +200,20 @@ const promptCopy = {
     },
     avoid: '避免：文字、標誌、浮水印、邊框、拼貼、分割畫面、多餘的視角或多餘的人物。不要重現參考圖卡本身。',
     notes: (notes: string) => `補充說明：${notes}`,
+    // 表情與鏡頭（2026-12-01）
+    lineArtFree: '人偶線稿。只採用身體姿勢、重心與手勢；拍攝高度與取景依下方「鏡頭」那行。不要畫出人偶線條或關節。',
+    depthFree:
+      '身體姿勢的深度圖（越亮越靠近鏡頭）。只採用姿勢與肢體前後關係；拍攝高度與取景依下方「鏡頭」那行。不要照搬灰階效果或深色背景。',
+    studioNoLight: '畫風：精緻的影棚時尚攝影。',
+    shotLabel: { expression: '表情', camera: '鏡頭', light: '光線', color: '色調' },
+    keepFace: '只改變表情，人物設計保持不變。',
+    poseCamera: '拍攝高度與取景跟隨姿勢圖',
+    heightFromPose: '拍攝高度同姿勢圖',
+    framingFromPose: '取景同姿勢圖',
+    notSelfie: '由他人拍攝，不是自拍',
+    sharp: '臉部清晰對焦',
+    line: (label: string, text: string) => `${label}：${text}。`,
+    list: '；',
     join: '',
   },
 } satisfies Record<Lang, unknown>;
@@ -173,9 +224,39 @@ export function panelLabel(ref: ImageReference): string {
   return color ? `${panelTitle[ref.kind]} · ${color.en}` : panelTitle[ref.kind];
 }
 
+/** 表情、鏡頭、光線、色調、質感各一行；都沒選＝預設值（表情、鏡頭、色調三行照樣有） */
+function shotLines(shot: ShotSettings, style: CardStyle, lang: Lang, hasCharacter: boolean): string[] {
+  const c = promptCopy[lang];
+  const text = (parts: string[]) => parts.filter(Boolean).join(c.list);
+  const expression = c.line(c.shotLabel.expression, shotOption('expression', shot.expression).prompt[lang]);
+  const heightSet = shot.height !== defaultShot.height,
+    framingSet = shot.framing !== defaultShot.framing;
+  const camera = text([
+    ...(heightSet || framingSet
+      ? [
+          heightSet ? shotOption('height', shot.height).prompt[lang] : c.heightFromPose,
+          framingSet ? shotOption('framing', shot.framing).prompt[lang] : c.framingFromPose,
+        ]
+      : [c.poseCamera]),
+    lensOffStyles.includes(style) ? '' : shotOption('lens', shot.lens).prompt[lang],
+    c.notSelfie,
+    c.sharp,
+  ]);
+  const lines = [
+    hasCharacter ? `${expression}${lang === 'en' ? ' ' : ''}${c.keepFace}` : expression,
+    c.line(c.shotLabel.camera, camera),
+  ];
+  if (shot.light !== defaultShot.light)
+    lines.push(c.line(c.shotLabel.light, shotOption('light', shot.light).prompt[lang]));
+  lines.push(c.line(c.shotLabel.color, shotOption('color', shot.color).prompt[lang]));
+  for (const t of textureOptions)
+    if (shot.texture.includes(t.id) && !t.off.includes(style)) lines.push(c.line(t.line[lang], t.prompt[lang]));
+  return lines;
+}
+
 export function buildCardPrompt(
   references: ImageReference[],
-  options: { style: CardStyle; aspect: Aspect; notes: string; lang?: Lang },
+  options: { style: CardStyle; aspect: Aspect; notes: string; lang?: Lang; shot?: ShotSettings },
 ): string {
   const refs = orderedReferences(references);
   if (!refs.length) return '';
@@ -185,8 +266,18 @@ export function buildCardPrompt(
   const hasCharacter = refs.some((ref) => ref.kind === 'character');
   const hair = refs.find((ref) => ref.kind === 'hairstyle');
   const uploaded = refs.filter((ref) => 'file' in ref);
+  const shot = options.shot;
+  // 指定了拍攝高度或取景：姿勢圖只管姿勢，鏡頭照「鏡頭」那行（不然兩句打架）
+  const freeCamera = shotOverridesPoseCamera(shot);
   const rule = (ref: ImageReference) => {
-    if (ref.kind === 'pose') return isDepthVariant(ref.variant) ? c.depth : c.lineArt;
+    if (ref.kind === 'pose')
+      return isDepthVariant(ref.variant)
+        ? freeCamera
+          ? c.depthFree
+          : c.depth
+        : freeCamera
+          ? c.lineArtFree
+          : c.lineArt;
     if (ref.kind === 'costume') return c.costume;
     if (ref.kind === 'character') return hair ? c.characterNoHair : c.character;
     return 'file' in ref ? c.hairstyleUpload : c.hairstyle;
@@ -208,7 +299,8 @@ export function buildCardPrompt(
     hairColor,
     hasCharacter ? '' : c.original,
     c.drape,
-    c.style[options.style],
+    // 影棚質感自帶「柔和均勻光」；選了光線就拿掉這半句
+    options.style === 'studio' && shot && shot.light !== defaultShot.light ? c.studioNoLight : c.style[options.style],
     c.aspect[options.aspect],
   ]
     .filter(Boolean)
@@ -220,6 +312,7 @@ export function buildCardPrompt(
     ...panels,
     '',
     result,
+    ...(shot ? shotLines(shot, options.style, lang, hasCharacter) : []),
     c.avoid,
   ];
   const notes = options.notes.trim();

@@ -35,6 +35,14 @@ import type { Aspect } from './reference-card';
 import { track, trackHairColor } from './stats';
 import { HairColorSelect, HairColorSwatches } from './hairstyle-ui';
 import { recommendedHairColor } from './hair-colors';
+import {
+  changedShotLabels,
+  defaultShot,
+  lensOffStyles,
+  shotGroups,
+  textureOptions,
+} from './shot-options';
+import type { ShotSettings } from './shot-options';
 
 const optionalKinds: Kind[] = ['character', 'hairstyle'];
 const noLocks: Record<Kind, boolean> = { pose: false, costume: false, character: false, hairstyle: false };
@@ -102,6 +110,7 @@ export function CardStudio({
   const [promptLang, setPromptLang] = useState<Lang>('en');
   const [locks, setLocks] = useState<Record<Kind, boolean>>(noLocks);
   const [notes, setNotes] = useState('');
+  const [shot, setShot] = useState<ShotSettings>(defaultShot);
   const [customPrompt, setCustomPrompt] = useState<{ text: string; references: string } | null>(
     null,
   );
@@ -123,10 +132,15 @@ export function CardStudio({
   // 髮色也算進指紋：上傳的髮型照換髮色選單時，提示詞要跟著重算
   const fingerprint = `${referenceFingerprint(references)}|${hairRef?.hairColor?.key || ''}`;
   const autoPrompt = useMemo(
-    () => buildCardPrompt(references, { style, aspect, notes, lang: promptLang }),
+    () => buildCardPrompt(references, { style, aspect, notes, lang: promptLang, shot }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [fingerprint, style, aspect, notes, promptLang],
+    [fingerprint, style, aspect, notes, promptLang, shot],
   );
+  const shotChanged = changedShotLabels(shot, lang, style);
+  const updateShot = (change: Partial<ShotSettings>) => {
+    setShot((current) => ({ ...current, ...change }));
+    setCustomPrompt(null);
+  };
   const customActive = customPrompt?.references === fingerprint;
   const prompt = customActive ? customPrompt.text : autoPrompt;
   const ready = missing.length === 0 && !!prompt.trim() && !characterLoading && !hairPending;
@@ -519,6 +533,77 @@ export function CardStudio({
               </button>
             ))}
           </div>
+          {/* 表情與鏡頭：點開挑選，選好的自動寫進提示詞；沒動＝預設值 */}
+          <details className="studio-shot">
+            <summary>
+              {t.shotTitle}
+              <small>{shotChanged.length ? shotChanged.join('・') : t.shotDefault}</small>
+            </summary>
+            <p className="studio-shot-hint">{t.shotHint}</p>
+            {shotGroups.map((group) => {
+              const off = group.id === 'lens' && lensOffStyles.includes(style);
+              return (
+                <div className="studio-shot-group" key={group.id} role="group" aria-label={group.label[lang]}>
+                  <span className="studio-shot-label">
+                    {group.label[lang]}
+                    {off && <small>{t.shotNotForStyle}</small>}
+                  </span>
+                  <div className="studio-styles">
+                    {group.options.map((option) => (
+                      <button
+                        key={option.id}
+                        aria-pressed={!off && shot[group.id] === option.id}
+                        disabled={off}
+                        onClick={() => updateShot({ [group.id]: option.id })}
+                      >
+                        {option.label[lang]}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+            <div className="studio-shot-group" role="group" aria-label={t.shotTexture}>
+              <span className="studio-shot-label">{t.shotTexture}</span>
+              <div className="studio-styles">
+                {textureOptions.map((option) => {
+                  const off = option.off.includes(style),
+                    on = shot.texture.includes(option.id);
+                  return (
+                    <button
+                      key={option.id}
+                      aria-pressed={!off && on}
+                      disabled={off}
+                      title={off ? t.shotNotForStyle : undefined}
+                      onClick={() =>
+                        updateShot({
+                          texture: on
+                            ? shot.texture.filter((id) => id !== option.id)
+                            : [...shot.texture, option.id],
+                        })
+                      }
+                    >
+                      {option.label[lang]}
+                    </button>
+                  );
+                })}
+              </div>
+              {textureOptions.some((option) => option.off.includes(style)) && (
+                <small className="studio-shot-note">{t.shotTextureNote}</small>
+              )}
+            </div>
+            <button
+              className="text-action"
+              disabled={!shotChanged.length && !shot.texture.length}
+              onClick={() => {
+                setShot(defaultShot);
+                setCustomPrompt(null);
+              }}
+            >
+              <RotateCcw size={13} />
+              {t.shotReset}
+            </button>
+          </details>
           <label className="studio-field-label" htmlFor="studio-aspect">
             {t.aspect}
           </label>
