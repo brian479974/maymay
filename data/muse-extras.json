@@ -460168,6 +460168,178 @@
    ]
   },
   {
+   "id": "muse-pose-j009",
+   "kind": "pose",
+   "code": "JPS-009",
+   "title": {
+    "zh": "手肘高举・手背贴脸颊",
+    "en": "Elbow raised high, back of hand on cheek"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "手肘高举 手背贴脸颊 JoJo 夸张 时装",
+    "en": "Elbow raised high, back of hand on cheek JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j009_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j009_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j009_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j009_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j009_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j009_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j009_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j009_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j009_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j009_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j009_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j009_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j009_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j009_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j009_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j009_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j009_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j009_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j009_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j009_side_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j010",
+   "kind": "pose",
+   "code": "JPS-010",
+   "title": {
+    "zh": "双臂后展・挺胸仰头",
+    "en": "Arms swept back, chest out, head tilted back"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双臂后展 挺胸仰头 JoJo 夸张 时装",
+    "en": "Arms swept back, chest out, head tilted back JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j010_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j010_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j010_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j010_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j010_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j010_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j010_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j010_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j010_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j010_high_depth.png"
+     }
+    }
+   ]
+  },
+  {
    "id": "muse-pose-j011",
    "kind": "pose",
    "code": "JPS-011",
@@ -460286,6 +460458,330 @@
    ]
   },
   {
+   "id": "muse-pose-j012",
+   "kind": "pose",
+   "code": "JPS-012",
+   "title": {
+    "zh": "指向天空・单脚点地",
+    "en": "Pointing to the sky on one toe"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "指向天空 单脚点地 JoJo 夸张 时装",
+    "en": "Pointing to the sky on one toe JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j012_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j012_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j012_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j012_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j012_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j013",
+   "kind": "pose",
+   "code": "JPS-013",
+   "title": {
+    "zh": "双手抱肩・耸肩扭身",
+    "en": "Hugging own shoulders, twisted"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手抱肩 耸肩扭身 JoJo 夸张 时装",
+    "en": "Hugging own shoulders, twisted JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j013_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j013_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j013_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j013_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j013_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j014",
+   "kind": "pose",
+   "code": "JPS-014",
+   "title": {
+    "zh": "手掌抵额・另一手伸前",
+    "en": "Palm on forehead, other hand reaching forward"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "手掌抵额 另一手伸前 JoJo 夸张 时装",
+    "en": "Palm on forehead, other hand reaching forward JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j014_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j014_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j014_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j014_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j014_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j015",
+   "kind": "pose",
+   "code": "JPS-015",
+   "title": {
+    "zh": "侧脸叉腰・手指划过下巴",
+    "en": "Profile turn, hand on hip, finger along chin"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "侧脸叉腰 手指划过下巴 JoJo 夸张 时装",
+    "en": "Profile turn, hand on hip, finger along chin JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j015_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j015_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j015_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j015_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j015_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j016",
+   "kind": "pose",
+   "code": "JPS-016",
+   "title": {
+    "zh": "单腿抬膝・双手展开",
+    "en": "Knee raised, arms spread wide"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "单腿抬膝 双手展开 JoJo 夸张 时装",
+    "en": "Knee raised, arms spread wide JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j016_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j016_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j016_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j016_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j016_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j017",
+   "kind": "pose",
+   "code": "JPS-017",
+   "title": {
+    "zh": "背对镜头・反手指人",
+    "en": "Back to camera, pointing behind"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "背对镜头 反手指人 JoJo 夸张 时装",
+    "en": "Back to camera, pointing behind JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j017_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j017_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j017_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j017_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j017_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
    "id": "muse-pose-j018",
    "kind": "pose",
    "code": "JPS-018",
@@ -460399,6 +460895,492 @@
       "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_diag_depth.webp",
       "image": "/muse-assets/pose/images/muse-pose-j018_diag_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j018_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j019",
+   "kind": "pose",
+   "code": "JPS-019",
+   "title": {
+    "zh": "手腕交叉于胸前・后仰",
+    "en": "Wrists crossed at chest, leaning back"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "手腕交叉于胸前 后仰 JoJo 夸张 时装",
+    "en": "Wrists crossed at chest, leaning back JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j019_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j019_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j019_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j019_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j019_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j019_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j019_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j020",
+   "kind": "pose",
+   "code": "JPS-020",
+   "title": {
+    "zh": "一手遮半脸・一手掐腰",
+    "en": "Half face covered, hand gripping waist"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "一手遮半脸 一手掐腰 JoJo 夸张 时装",
+    "en": "Half face covered, hand gripping waist JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j020_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j020_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j020_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j020_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j020_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j020_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j020_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j021",
+   "kind": "pose",
+   "code": "JPS-021",
+   "title": {
+    "zh": "大幅扭身・双手指同方向",
+    "en": "Big twist, both hands pointing the same way"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "大幅扭身 双手指同方向 JoJo 夸张 时装",
+    "en": "Big twist, both hands pointing the same way JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j021_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j021_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j021_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j021_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j021_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j021_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j021_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j022",
+   "kind": "pose",
+   "code": "JPS-022",
+   "title": {
+    "zh": "单手托下巴・翘脚站",
+    "en": "Hand under chin, crossed-foot stance"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "单手托下巴 翘脚站 JoJo 夸张 时装",
+    "en": "Hand under chin, crossed-foot stance JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j022_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j022_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j022_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j022_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j022_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j022_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j022_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j023",
+   "kind": "pose",
+   "code": "JPS-023",
+   "title": {
+    "zh": "双手高举交叉・踮脚",
+    "en": "Arms crossed overhead, on tiptoe"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手高举交叉 踮脚 JoJo 夸张 时装",
+    "en": "Arms crossed overhead, on tiptoe JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j023_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j023_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j023_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j023_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j023_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j023_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j023_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j024",
+   "kind": "pose",
+   "code": "JPS-024",
+   "title": {
+    "zh": "前倾伸手・掌心向镜头",
+    "en": "Leaning forward, palm toward camera"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "前倾伸手 掌心向镜头 JoJo 夸张 时装",
+    "en": "Leaning forward, palm toward camera JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j024_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j024_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j024_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j024_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j024_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j024_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j024_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j025",
+   "kind": "pose",
+   "code": "JPS-025",
+   "title": {
+    "zh": "手背托腮・肩膀前推",
+    "en": "Back of hand under cheek, shoulder forward"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "手背托腮 肩膀前推 JoJo 夸张 时装",
+    "en": "Back of hand under cheek, shoulder forward JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j025_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j025_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j025_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j025_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j025_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j025_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j025_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j026",
+   "kind": "pose",
+   "code": "JPS-026",
+   "title": {
+    "zh": "侧腰弯曲・手臂成弧",
+    "en": "Side bend with arched arm"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "侧腰弯曲 手臂成弧 JoJo 夸张 时装",
+    "en": "Side bend with arched arm JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j026_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j026_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j026_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j026_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j026_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j026_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j026_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j027",
+   "kind": "pose",
+   "code": "JPS-027",
+   "title": {
+    "zh": "双手掩口・弯膝内八",
+    "en": "Both hands over mouth, knees inward"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手掩口 弯膝内八 JoJo 夸张 时装",
+    "en": "Both hands over mouth, knees inward JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j027_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j027_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j027_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j027_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j027_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j027_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j027_front_depth.png"
      }
     }
    ]
@@ -461107,6 +462089,1026 @@
       "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_diag_depth.webp",
       "image": "/muse-assets/pose/images/muse-pose-j033_diag_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j033_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j034",
+   "kind": "pose",
+   "code": "JPS-034",
+   "title": {
+    "zh": "掌心贴胸・头向后仰",
+    "en": "Palm on chest, head thrown back"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "掌心贴胸 头向后仰 JoJo 夸张 时装",
+    "en": "Palm on chest, head thrown back JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j034_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j034_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j034_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j034_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j034_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j034_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j034_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j034_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j034_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j034_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j034_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j034_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j034_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j034_high_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j035",
+   "kind": "pose",
+   "code": "JPS-035",
+   "title": {
+    "zh": "扶颈侧倾・脚尖外八",
+    "en": "Hand on neck, leaning to the side, toes out"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "扶颈侧倾 脚尖外八 JoJo 夸张 时装",
+    "en": "Hand on neck, leaning to the side, toes out JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j035_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j035_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j035_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j035_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j035_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j035_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j035_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j036",
+   "kind": "pose",
+   "code": "JPS-036",
+   "title": {
+    "zh": "双手比枪・交叉脚",
+    "en": "Two finger guns, crossed feet"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手比枪 交叉脚 JoJo 夸张 时装",
+    "en": "Two finger guns, crossed feet JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j036_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j036_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j036_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j036_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j036_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j036_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j036_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j038",
+   "kind": "pose",
+   "code": "JPS-038",
+   "title": {
+    "zh": "双手外翻・手腕相贴",
+    "en": "Wrists together, hands flared out"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手外翻 手腕相贴 JoJo 夸张 时装",
+    "en": "Wrists together, hands flared out JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j038_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j038_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j038_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j038_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j038_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j038_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j038_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j039",
+   "kind": "pose",
+   "code": "JPS-039",
+   "title": {
+    "zh": "一手搭额远眺・侧身",
+    "en": "Shading eyes, looking far, turned body"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "一手搭额远眺 侧身 JoJo 夸张 时装",
+    "en": "Shading eyes, looking far, turned body JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j039_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j039_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j039_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j039_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j039_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j039_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j039_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j040",
+   "kind": "pose",
+   "code": "JPS-040",
+   "title": {
+    "zh": "手肘抵手肘・手指张开",
+    "en": "Elbow on elbow, fingers spread"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "手肘抵手肘 手指张开 JoJo 夸张 时装",
+    "en": "Elbow on elbow, fingers spread JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j040_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j040_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j040_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j040_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j040_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j040_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j040_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j041",
+   "kind": "pose",
+   "code": "JPS-041",
+   "title": {
+    "zh": "后仰・双手抱头",
+    "en": "Leaning back, both hands behind head"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "后仰 双手抱头 JoJo 夸张 时装",
+    "en": "Leaning back, both hands behind head JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j041_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j041_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j041_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j041_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j041_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j041_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j041_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j042",
+   "kind": "pose",
+   "code": "JPS-042",
+   "title": {
+    "zh": "双手抓领口・耸肩",
+    "en": "Gripping collar, shoulders up"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手抓领口 耸肩 JoJo 夸张 时装",
+    "en": "Gripping collar, shoulders up JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j042_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j042_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j042_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j042_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j042_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j042_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j042_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j043",
+   "kind": "pose",
+   "code": "JPS-043",
+   "title": {
+    "zh": "踮脚转身・双手外展",
+    "en": "Spinning on toes, arms flared"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "踮脚转身 双手外展 JoJo 夸张 时装",
+    "en": "Spinning on toes, arms flared JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j043_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j043_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j043_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j043_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j043_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j043_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j043_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j044",
+   "kind": "pose",
+   "code": "JPS-044",
+   "title": {
+    "zh": "单手托肘・指尖抵太阳穴",
+    "en": "Finger on temple, other hand holding elbow"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "单手托肘 指尖抵太阳穴 JoJo 夸张 时装",
+    "en": "Finger on temple, other hand holding elbow JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j044_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j044_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j044_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j044_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j044_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j044_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j044_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j045",
+   "kind": "pose",
+   "code": "JPS-045",
+   "title": {
+    "zh": "双臂上举成V・后仰",
+    "en": "Arms raised in a V, leaning back"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双臂上举成V 后仰 JoJo 夸张 时装",
+    "en": "Arms raised in a V, leaning back JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j045_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j045_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j045_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j045_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j045_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j045_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j045_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j047",
+   "kind": "pose",
+   "code": "JPS-047",
+   "title": {
+    "zh": "单手扶腰・手指梳过头顶",
+    "en": "Fingers through the head, hand on waist"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "单手扶腰 手指梳过头顶 JoJo 夸张 时装",
+    "en": "Fingers through the head, hand on waist JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j047_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j047_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j047_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j047_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j047_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j047_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j047_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j048",
+   "kind": "pose",
+   "code": "JPS-048",
+   "title": {
+    "zh": "交叉手指向镜头・前倾",
+    "en": "Crossed arms pointing at camera, leaning forward"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "交叉手指向镜头 前倾 JoJo 夸张 时装",
+    "en": "Crossed arms pointing at camera, leaning forward JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j048_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j048_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j048_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j048_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j048_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j048_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j048_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j049",
+   "kind": "pose",
+   "code": "JPS-049",
+   "title": {
+    "zh": "侧身弓背・手托下巴",
+    "en": "Hunched side stance, hand under chin"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "侧身弓背 手托下巴 JoJo 夸张 时装",
+    "en": "Hunched side stance, hand under chin JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j049_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j049_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j049_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j049_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j049_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j049_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j049_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j050",
+   "kind": "pose",
+   "code": "JPS-050",
+   "title": {
+    "zh": "手背遮额・倒向一侧",
+    "en": "Back of hand on forehead, falling to the side"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "手背遮额 倒向一侧 JoJo 夸张 时装",
+    "en": "Back of hand on forehead, falling to the side JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j050_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j050_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j050_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j050_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j050_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j050_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j050_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j050_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j050_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j050_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j050_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j050_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j050_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j050_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j050_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j050_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j050_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j050_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j050_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j050_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j050_low_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j051",
+   "kind": "pose",
+   "code": "JPS-051",
+   "title": {
+    "zh": "双手比心于脸旁・扭身",
+    "en": "Hands forming a heart beside the face, twisted"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手比心于脸旁 扭身 JoJo 夸张 时装",
+    "en": "Hands forming a heart beside the face, twisted JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j051_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j051_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j051_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j051_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j051_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j051_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j051_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j052",
+   "kind": "pose",
+   "code": "JPS-052",
+   "title": {
+    "zh": "一手伸前抓空・一手护胸",
+    "en": "Grasping forward, other hand guarding chest"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "一手伸前抓空 一手护胸 JoJo 夸张 时装",
+    "en": "Grasping forward, other hand guarding chest JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j052_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j052_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j052_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j052_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j052_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j052_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j052_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j053",
+   "kind": "pose",
+   "code": "JPS-053",
+   "title": {
+    "zh": "双手垂落・头后仰到极限",
+    "en": "Arms dropped, head thrown fully back"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手垂落 头后仰到极限 JoJo 夸张 时装",
+    "en": "Arms dropped, head thrown fully back JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j053_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j053_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j053_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j053_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j053_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j053_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j053_front_depth.png"
      }
     }
    ]
