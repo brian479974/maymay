@@ -459222,6 +459222,1894 @@
      "original": "/muse-assets/costume/originals/muse-costume-f613.jpg"
     }
    ]
+  },
+  {
+   "id": "muse-pose-j001",
+   "kind": "pose",
+   "code": "JPS-001",
+   "title": {
+    "zh": "扭身遮脸・单手张指",
+    "en": "Twisted stance, splayed hand over face"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "扭身遮脸 单手张指 JoJo 夸张 时装",
+    "en": "Twisted stance, splayed hand over face JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j001_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j001_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j001_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j001_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j001_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j001_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j001_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j001_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j001_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j001_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j001_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j001_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j001_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j001_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j001_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j001_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j001_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j001_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j001_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j001_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j001_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j001_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j001_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j001_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j001_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j001_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j002",
+   "kind": "pose",
+   "code": "JPS-002",
+   "title": {
+    "zh": "叉腰指向・大跨步",
+    "en": "Hand on hip, pointing, wide stance"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "叉腰指向 大跨步 JoJo 夸张 时装",
+    "en": "Hand on hip, pointing, wide stance JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j002_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j002_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j002_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j002_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j002_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j002_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j002_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j002_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j002_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j002_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j002_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j002_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j002_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j002_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j002_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j002_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j002_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j002_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j002_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j002_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j002_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j002_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j002_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j002_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j002_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j002_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j003",
+   "kind": "pose",
+   "code": "JPS-003",
+   "title": {
+    "zh": "双臂交叉・张指框脸・交叉腿",
+    "en": "Crossed arms framing the face, crossed legs"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双臂交叉 张指框脸 交叉腿 JoJo 夸张 时装",
+    "en": "Crossed arms framing the face, crossed legs JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j003_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j003_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j003_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j003_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j003_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j003_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j003_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j003_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j003_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j003_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j003_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j003_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j003_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j003_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j003_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j003_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j003_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j003_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j003_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j003_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j003_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j003_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j003_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j003_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j003_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j003_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j004",
+   "kind": "pose",
+   "code": "JPS-004",
+   "title": {
+    "zh": "后仰托额・单手外推",
+    "en": "Backbend touching forehead, other arm pushing out"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "后仰托额 单手外推 JoJo 夸张 时装",
+    "en": "Backbend touching forehead, other arm pushing out JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j004_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j004_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j004_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j004_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j004_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j004_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j004_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j004_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j004_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j004_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j004_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j004_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j004_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j004_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j004_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j004_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j004_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j004_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j004_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j004_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j004_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j004_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j004_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j004_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j004_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j004_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j005",
+   "kind": "pose",
+   "code": "JPS-005",
+   "title": {
+    "zh": "侧身回头・指尖抵唇",
+    "en": "Turned away, looking back, fingertip on lips"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "侧身回头 指尖抵唇 JoJo 夸张 时装",
+    "en": "Turned away, looking back, fingertip on lips JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j005_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j005_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j005_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j005_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j005_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j005_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j005_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j005_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j005_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j005_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j005_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j005_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j005_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j005_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j005_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j005_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j005_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j005_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j005_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j005_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j005_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j005_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j005_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j005_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j005_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j005_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j006",
+   "kind": "pose",
+   "code": "JPS-006",
+   "title": {
+    "zh": "双手交叠头顶・扭腰",
+    "en": "Hands stacked on top of head, twisted waist"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手交叠头顶 扭腰 JoJo 夸张 时装",
+    "en": "Hands stacked on top of head, twisted waist JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j006_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j006_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j006_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j006_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j006_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j006_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j006_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j006_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j006_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j006_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j006_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j006_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j006_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j006_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j006_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j006_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j006_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j006_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j006_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j006_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j006_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j006_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j006_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j006_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j006_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j006_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j007",
+   "kind": "pose",
+   "code": "JPS-007",
+   "title": {
+    "zh": "单手遮眼・身体后倾",
+    "en": "One hand over eyes, body leaning back"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "单手遮眼 身体后倾 JoJo 夸张 时装",
+    "en": "One hand over eyes, body leaning back JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j007_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j007_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j007_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j007_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j007_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j007_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j007_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j007_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j007_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j007_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j007_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j007_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j007_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j007_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j007_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j007_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j007_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j007_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j007_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j007_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j007_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j007_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j007_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j007_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j007_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j007_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j008",
+   "kind": "pose",
+   "code": "JPS-008",
+   "title": {
+    "zh": "掌心朝外框眼・弯腰前倾",
+    "en": "Palm framing one eye, bending forward"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "掌心朝外框眼 弯腰前倾 JoJo 夸张 时装",
+    "en": "Palm framing one eye, bending forward JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j008_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j008_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j008_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j008_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j008_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j008_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j008_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j008_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j008_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j008_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j008_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j008_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j008_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j008_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j008_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j008_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j008_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j008_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j008_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j008_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j008_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j008_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j008_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j008_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j008_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j008_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j011",
+   "kind": "pose",
+   "code": "JPS-011",
+   "title": {
+    "zh": "单手撑膝・低身扭转",
+    "en": "Low twisted stance, hand on knee"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "单手撑膝 低身扭转 JoJo 夸张 时装",
+    "en": "Low twisted stance, hand on knee JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j011_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j011_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j011_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j011_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j011_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j011_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j011_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j011_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j011_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j011_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j011_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j011_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j011_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j011_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j011_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j011_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j011_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j011_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j011_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j011_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j011_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j011_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j011_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j011_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j011_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j011_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j018",
+   "kind": "pose",
+   "code": "JPS-018",
+   "title": {
+    "zh": "双手比框・半蹲",
+    "en": "Both hands making a frame, half squat"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手比框 半蹲 JoJo 夸张 时装",
+    "en": "Both hands making a frame, half squat JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j018_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j018_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j018_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j018_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j018_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j018_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j018_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j018_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j018_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j018_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j018_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j018_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j018_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j018_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j018_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j018_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j018_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j018_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j018_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j018_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j018_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j018_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j018_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j018_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j018_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j018_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j028",
+   "kind": "pose",
+   "code": "JPS-028",
+   "title": {
+    "zh": "一手插腰・一手拨头",
+    "en": "One hand on hip, other sweeping the head"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "一手插腰 一手拨头 JoJo 夸张 时装",
+    "en": "One hand on hip, other sweeping the head JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j028_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j028_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j028_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j028_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j028_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j028_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j028_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j028_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j028_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j028_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j028_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j028_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j028_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j028_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j028_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j028_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j028_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j028_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j028_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j028_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j028_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j028_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j028_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j028_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j028_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j028_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j029",
+   "kind": "pose",
+   "code": "JPS-029",
+   "title": {
+    "zh": "背弓扭身・回望指尖",
+    "en": "Arched twist, looking back at fingertips"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "背弓扭身 回望指尖 JoJo 夸张 时装",
+    "en": "Arched twist, looking back at fingertips JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j029_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j029_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j029_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j029_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j029_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j029_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j029_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j029_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j029_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j029_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j029_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j029_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j029_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j029_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j029_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j029_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j029_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j029_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j029_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j029_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j029_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j029_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j029_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j029_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j029_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j029_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j030",
+   "kind": "pose",
+   "code": "JPS-030",
+   "title": {
+    "zh": "低头遮脸・手肘相靠",
+    "en": "Head down, elbows together covering face"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "低头遮脸 手肘相靠 JoJo 夸张 时装",
+    "en": "Head down, elbows together covering face JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j030_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j030_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j030_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j030_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j030_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j030_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j030_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j030_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j030_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j030_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j030_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j030_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j030_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j030_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j030_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j030_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j030_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j030_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j030_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j030_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j030_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j030_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j030_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j030_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j030_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j030_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j031",
+   "kind": "pose",
+   "code": "JPS-031",
+   "title": {
+    "zh": "单手伸展・身体成斜线",
+    "en": "Stretched diagonal line"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "单手伸展 身体成斜线 JoJo 夸张 时装",
+    "en": "Stretched diagonal line JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j031_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j031_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j031_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j031_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j031_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j031_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j031_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j031_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j031_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j031_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j031_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j031_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j031_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j031_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j031_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j031_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j031_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j031_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j031_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j031_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j031_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j031_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j031_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j031_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j031_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j031_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j032",
+   "kind": "pose",
+   "code": "JPS-032",
+   "title": {
+    "zh": "双手捧脸・身体扭转",
+    "en": "Both hands cupping the face, twisted body"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "双手捧脸 身体扭转 JoJo 夸张 时装",
+    "en": "Both hands cupping the face, twisted body JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j032_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j032_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j032_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j032_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j032_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j032_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j032_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j032_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j032_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j032_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j032_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j032_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j032_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j032_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j032_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j032_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j032_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j032_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j032_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j032_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j032_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j032_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j032_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j032_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j032_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j032_diag_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j033",
+   "kind": "pose",
+   "code": "JPS-033",
+   "title": {
+    "zh": "一手指地・一手指天",
+    "en": "One hand pointing down, other pointing up"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "一手指地 一手指天 JoJo 夸张 时装",
+    "en": "One hand pointing down, other pointing up JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j033_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j033_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j033_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j033_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j033_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j033_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j033_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j033_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j033_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j033_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j033_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j033_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j033_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j033_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j033_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j033_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j033_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j033_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j033_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j033_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j033_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j033_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j033_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j033_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j033_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j033_diag_depth.png"
+     }
+    }
+   ]
   }
  ]
 }
