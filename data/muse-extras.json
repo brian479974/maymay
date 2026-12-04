@@ -460266,6 +460266,22 @@
       "image": "/muse-assets/pose/images/muse-pose-j009_side_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j009_side_depth.png"
      }
+    },
+    {
+     "id": "muse-pose-j009_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j009_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j009_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j009_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j009_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j009_diag_depth.png"
+     }
     }
    ]
   },
@@ -460335,6 +460351,54 @@
       "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_high_depth.webp",
       "image": "/muse-assets/pose/images/muse-pose-j010_high_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j010_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j010_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j010_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j010_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j010_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j010_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j010_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j010_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j010_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j010_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j010_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j010_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j010_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j010_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j010_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j010_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j010_diag_depth.png"
      }
     }
    ]
@@ -460508,6 +460572,70 @@
       "image": "/muse-assets/pose/images/muse-pose-j012_front_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j012_front_depth.png"
      }
+    },
+    {
+     "id": "muse-pose-j012_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j012_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j012_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j012_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j012_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j012_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j012_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j012_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j012_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j012_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j012_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j012_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j012_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j012_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j012_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j012_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j012_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j012_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j012_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j012_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j012_diag_depth.png"
+     }
     }
    ]
   },
@@ -460561,6 +460689,70 @@
       "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_front_depth.webp",
       "image": "/muse-assets/pose/images/muse-pose-j013_front_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j013_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j013_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j013_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j013_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j013_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j013_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j013_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j013_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j013_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j013_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j013_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j013_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j013_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j013_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j013_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j013_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j013_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j013_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j013_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j013_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j013_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j013_diag_depth.png"
      }
     }
    ]
@@ -460616,6 +460808,70 @@
       "image": "/muse-assets/pose/images/muse-pose-j014_front_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j014_front_depth.png"
      }
+    },
+    {
+     "id": "muse-pose-j014_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j014_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j014_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j014_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j014_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j014_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j014_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j014_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j014_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j014_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j014_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j014_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j014_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j014_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j014_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j014_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j014_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j014_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j014_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j014_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j014_diag_depth.png"
+     }
     }
    ]
   },
@@ -460669,6 +460925,70 @@
       "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_front_depth.webp",
       "image": "/muse-assets/pose/images/muse-pose-j015_front_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j015_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j015_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j015_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j015_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j015_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j015_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j015_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j015_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j015_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j015_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j015_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j015_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j015_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j015_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j015_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j015_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j015_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j015_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j015_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j015_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j015_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j015_diag_depth.png"
      }
     }
    ]
@@ -460724,6 +461044,70 @@
       "image": "/muse-assets/pose/images/muse-pose-j016_front_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j016_front_depth.png"
      }
+    },
+    {
+     "id": "muse-pose-j016_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j016_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j016_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j016_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j016_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j016_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j016_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j016_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j016_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j016_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j016_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j016_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j016_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j016_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j016_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j016_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j016_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j016_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j016_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j016_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j016_diag_depth.png"
+     }
     }
    ]
   },
@@ -460777,6 +461161,70 @@
       "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_front_depth.webp",
       "image": "/muse-assets/pose/images/muse-pose-j017_front_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j017_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j017_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j017_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j017_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j017_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j017_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j017_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j017_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j017_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j017_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j017_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j017_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j017_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j017_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j017_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j017_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j017_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j017_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j017_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j017_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j017_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j017_diag_depth.png"
      }
     }
    ]
@@ -462272,6 +462720,92 @@
    ]
   },
   {
+   "id": "muse-pose-j037",
+   "kind": "pose",
+   "code": "JPS-037",
+   "title": {
+    "zh": "单膝跪地・手覆脸",
+    "en": "One knee down, hand over face"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "单膝跪地 手覆脸 JoJo 夸张 时装",
+    "en": "One knee down, hand over face JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j037_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j037_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j037_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j037_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j037_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j037_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j037_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j037_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j037_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j037_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j037_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j037_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j037_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j037_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j037_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j037_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j037_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j037_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j037_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j037_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j037_side_depth.png"
+     }
+    }
+   ]
+  },
+  {
    "id": "muse-pose-j038",
    "kind": "pose",
    "code": "JPS-038",
@@ -462699,6 +463233,124 @@
       "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j045_front_depth.webp",
       "image": "/muse-assets/pose/images/muse-pose-j045_front_depth.webp",
       "original": "/muse-assets/pose/originals/muse-pose-j045_front_depth.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muse-pose-j046",
+   "kind": "pose",
+   "code": "JPS-046",
+   "title": {
+    "zh": "手掌朝下压・低姿势",
+    "en": "Palms pressing down, low pose"
+   },
+   "category": {
+    "id": "jojo",
+    "zh": "JoJo 立",
+    "en": "JoJo poses"
+   },
+   "series": {
+    "zh": "全身 · 夸张时装",
+    "en": "Full body · dramatic fashion"
+   },
+   "extended": false,
+   "tags": [
+    {
+     "id": "unisex",
+     "zh": "中性",
+     "en": "Unisex"
+    }
+   ],
+   "keywords": {
+    "zh": "手掌朝下压 低姿势 JoJo 夸张 时装",
+    "en": "Palms pressing down, low pose JoJo dramatic fashion"
+   },
+   "source": "muse",
+   "provenance": {
+    "provider": "Codex (OpenAI GPT Image)",
+    "created": "2026-12-04",
+    "note": "Muse 自製（中性無臉人偶，JoJo 式時裝誇張姿勢；正面文字生成、其餘四角以正面為參考）；深度圖由 Depth Anything V2 Large 轉出"
+   },
+   "variants": [
+    {
+     "id": "muse-pose-j046_front",
+     "angle": "front",
+     "label": {
+      "zh": "正面",
+      "en": "Front"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_front.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j046_front.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j046_front.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_front_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j046_front_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j046_front_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j046_high",
+     "angle": "high",
+     "label": {
+      "zh": "俯视",
+      "en": "High angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_high.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j046_high.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j046_high.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_high_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j046_high_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j046_high_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j046_low",
+     "angle": "low",
+     "label": {
+      "zh": "仰视",
+      "en": "Low angle"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_low.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j046_low.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j046_low.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_low_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j046_low_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j046_low_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j046_side",
+     "angle": "side",
+     "label": {
+      "zh": "侧面",
+      "en": "Side"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_side.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j046_side.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j046_side.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_side_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j046_side_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j046_side_depth.png"
+     }
+    },
+    {
+     "id": "muse-pose-j046_diag",
+     "angle": "diag",
+     "label": {
+      "zh": "斜侧",
+      "en": "Three-quarter"
+     },
+     "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_diag.webp",
+     "image": "/muse-assets/pose/images/muse-pose-j046_diag.webp",
+     "original": "/muse-assets/pose/originals/muse-pose-j046_diag.png",
+     "depth": {
+      "thumbnail": "/muse-assets/pose/thumbnails/muse-pose-j046_diag_depth.webp",
+      "image": "/muse-assets/pose/images/muse-pose-j046_diag_depth.webp",
+      "original": "/muse-assets/pose/originals/muse-pose-j046_diag_depth.png"
      }
     }
    ]
