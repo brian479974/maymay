@@ -311,7 +311,9 @@ main {
   z-index: 2;
   width: 230px;
   height: 320px;
-  left: 170px;
+  /* 781–1000px 兩欄時主視覺欄只有約 340px，固定 170px 會讓這張卡超出畫面右邊（2026-12-05 量到 800 寬溢出 37px）；
+     寬螢幕時 min() 取到 170px，位置跟原本一樣 */
+  left: min(170px, calc(100% - 252px));
   top: 150px;
   --r0: 3deg;
   animation: muse-float 8s -2s ease-in-out infinite;

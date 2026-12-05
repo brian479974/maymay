@@ -39,7 +39,7 @@ export const isStats = (value: unknown): value is Stats =>
 /** 只在正式網站回報，本機開發與預覽不灌數字 */
 const reporting = () =>
   typeof window !== 'undefined' &&
-  ['muse.toai.tw', 'muse.markforged.tw'].includes(window.location.hostname);
+  ['maymay.toai.tw', 'muse.toai.tw', 'muse.markforged.tw'].includes(window.location.hostname);
 
 /**
  * 要送出的請求內容（純函式，測試用）。髮型參考另外送一筆：計數服務還沒更新到認得髮型時，

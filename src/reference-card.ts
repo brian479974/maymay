@@ -43,7 +43,7 @@ const promptCopy = {
     intro: 'Please create ONE new image based on the attached reference sheet.',
     sheet: (n: number) => `The sheet has ${n} numbered panel${n > 1 ? 's' : ''}.`,
     sourceMixed:
-      'Panels taken from the Muse library show AI-generated, fictional adult characters; uploaded panels are my own design references. Everything is used only as character-design reference.',
+      'Panels taken from the MayMay library show AI-generated, fictional adult characters; uploaded panels are my own design references. Everything is used only as character-design reference.',
     sourceLibrary:
       'All people shown are AI-generated, fictional adult characters, used only as character-design references.',
     panel: (n: number, kind: Kind, rule: string) => `Panel ${n} · ${panelTitle[kind]}: ${rule}`,
@@ -106,7 +106,7 @@ const promptCopy = {
     intro: '请依照附上的参考图卡，生成「一张」新的图片。',
     sheet: (n: number) => `图卡共有 ${n} 个编号区块。`,
     sourceMixed:
-      '来自 Muse 图库的区块是 AI 生成的虚构成年角色；上传的区块是我自己的设计参考。全部只作为角色设计参考。',
+      '来自 MayMay 图库的区块是 AI 生成的虚构成年角色；上传的区块是我自己的设计参考。全部只作为角色设计参考。',
     sourceLibrary: '图中人物都是 AI 生成的虚构成年角色，只作为角色设计参考。',
     panel: (n: number, kind: Kind, rule: string) =>
       `区块 ${n} · ${{ pose: '姿势', costume: '服装', character: '人物设计', hairstyle: '发型' }[kind]}：${rule}`,
@@ -163,7 +163,7 @@ const promptCopy = {
     intro: '請依照附上的參考圖卡，生成「一張」新的圖片。',
     sheet: (n: number) => `圖卡共有 ${n} 個編號區塊。`,
     sourceMixed:
-      '來自 Muse 圖庫的區塊是 AI 生成的虛構成年角色；上傳的區塊是我自己的設計參考。全部只作為角色設計參考。',
+      '來自 MayMay 圖庫的區塊是 AI 生成的虛構成年角色；上傳的區塊是我自己的設計參考。全部只作為角色設計參考。',
     sourceLibrary: '圖中人物都是 AI 生成的虛構成年角色，只作為角色設計參考。',
     panel: (n: number, kind: Kind, rule: string) =>
       `區塊 ${n} · ${{ pose: '姿勢', costume: '服裝', character: '人物設計', hairstyle: '髮型' }[kind]}：${rule}`,
@@ -460,7 +460,7 @@ export async function renderReferenceCard(
   ctx.fillStyle = MUTED;
   ctx.font = `400 22px ${FONT}`;
   ctx.fillText(
-    'Reference card made with Muse · muse.toai.tw',
+    'Reference card made with MayMay · maymay.toai.tw',
     MARGIN,
     canvas.height - 40,
   );

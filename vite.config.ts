@@ -33,7 +33,7 @@ function contentSecurityPolicy(assetHost: string): Plugin {
   };
 }
 
-// 正式網址 https://muse.toai.tw/ 在網域根目錄；要部署到子路徑時用 VITE_BASE 指定。
+// 正式網址 https://maymay.toai.tw/（2026-12-05 起；原 muse.toai.tw 轉址） 在網域根目錄；要部署到子路徑時用 VITE_BASE 指定。
 // 圖片放 R2 時（有設 VITE_MUSE_ASSET_BASE），建置完把 dist/muse-assets 拿掉：發布檔只剩程式與清單，不再受 GitHub Pages 1 GB 限制
 function dropLocalMuseAssets(enabled: boolean): Plugin {
   return {

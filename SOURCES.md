@@ -1,16 +1,16 @@
 # Sources / 素材来源
 
-## Muse 繆思現況（2026-11-26）— 以這段為準
+## MayMay 美美現況（2026-11-26）— 以這段為準
 
 網站上「關於與聲明」的「網站聲明」是給訪客看的完整版（三語，文案在 `src/i18n.ts` 的 `legalSections`，連結在 `src/site-notice.tsx`）。這裡是給維護者的對照：
 
 - **非營利**：個人發起，免費、不用註冊、無廣告、不販售素材或服務。
-- **只是參考資料**：Muse 不幫任何人生成圖片；使用者下載參考圖卡後自己拿去 AI 工具生成（網站不串接任何生圖 API）。
+- **只是參考資料**：MayMay 不幫任何人生成圖片；使用者下載參考圖卡後自己拿去 AI 工具生成（網站不串接任何生圖 API）。
 - **開源**：程式碼 MIT（見 `LICENSE`），改建自 hongye007/open-pose-costume。開源只涵蓋程式碼，不涵蓋參考圖片。
-- **外部圖庫：2026-11-26 起網站上 0 張**（Brian：「連到別的網站的，我們都要擺脫掉」）。姿勢、服裝、人物的圖片全部換成 Muse 自製版，網站不從任何外部網站載入圖片，CSP 也不再放行上游圖庫網域；網站聲明不再列原網站與作者，也不放外部連結。
+- **外部圖庫：2026-11-26 起網站上 0 張**（Brian：「連到別的網站的，我們都要擺脫掉」）。姿勢、服裝、人物的圖片全部換成 MayMay 自製版，網站不從任何外部網站載入圖片，CSP 也不再放行上游圖庫網域；網站聲明不再列原網站與作者，也不放外部連結。
   - 仍沿用的文字資料：姿勢與服裝的編號、名稱、分類沿用原站清單；姿勢中文名稱參考 anhao/ai-pose-gallery-zh（MIT，資料部分屬原作者，見 `THIRD_PARTY_NOTICES.md`）。
   - 過去收錄的原站與作者（供查）：寫實服裝 AI Costume Gallery、動漫服裝 AI Costume Anime Gallery、姿勢 AI Pose Gallery（作者均為 ギア）；人物 AI Portrait Gallery（作者 あぎ）。
-- **Muse 自製（`public/muse-assets/`，每張的工具與日期記在 `data/muse-extras.json` 的 `provenance`）**
+- **MayMay 自製（`public/muse-assets/`，每張的工具與日期記在 `data/muse-extras.json` 的 `provenance`）**
   - 姿勢：全部自製。線稿 OpenAI GPT Image（6 組早期用 Grok）；深度圖 Depth Anything V2 **Large**
   - 服裝：隱形人台照，OpenAI GPT Image／Z-Image Turbo（Apache-2.0）／少數 Grok
   - 人物：虛構成年人，Z-Image Turbo、FLUX.2 klein 4B（Apache-2.0）、Qwen Image（Apache-2.0）、OpenAI GPT Image、Grok
@@ -19,7 +19,7 @@
 - ⚠️ **深度圖限非商業**：Depth Anything V2 Large 權重是 CC BY-NC 4.0（Small 才是 Apache-2.0），網站聲明寫明深度圖只供非商業用途。若要解除，得用 Small 重產全部深度圖（畫面會變，需 Brian 決定）。
 - **隱私**：無帳號、無 cookie、不存 IP；匿名計數只存「參考編號 × 動作 × 次數」與每日總數（`worker/schema.sql`）。上傳圖只在瀏覽器裡用。
 - **移除申請**：GitHub Issues（https://github.com/brian479974/muse/issues），確認後儘快移除。
-- 下方以 hongye007 原專案的紀錄為主，其中「自建扩展」那批（Atomflow 重繪的 42 套服飾、24 組姿勢、28 張人物）**Muse 沒有收錄**；`data/custom/`、`public/custom/` 在 Muse 不存在。
+- 下方以 hongye007 原專案的紀錄為主，其中「自建扩展」那批（Atomflow 重繪的 42 套服飾、24 組姿勢、28 張人物）**MayMay 沒有收錄**；`data/custom/`、`public/custom/` 在 MayMay 不存在。
 
 ---
 
@@ -30,7 +30,7 @@ Portrait metadata, WebP thumbnails and PNG originals: https://ai-portrait-galler
 | Dataset                                                          | Source                                      | Creator                        |
 | ---------------------------------------------------------------- | ------------------------------------------- | ------------------------------ |
 | Pose metadata (IDs, names, categories)                           | https://ai-pose-gallery.pages.dev/          | ギア · https://x.com/giaaibusi |
-| Pose line art and depth maps (since 2026-11-19)                  | Muse-made, `public/muse-assets/pose/`       | Muse (AI-generated mannequins) |
+| Pose line art and depth maps (since 2026-11-19)                  | MayMay-made, `public/muse-assets/pose/`       | MayMay (AI-generated mannequins) |
 | Costume metadata, thumbnails, WebP previews, PNG originals       | https://ai-costume-gallery.pages.dev/       | ギア · https://x.com/giaaibusi |
 | Anime costume metadata, thumbnails, WebP previews, PNG originals | https://ai-costume-anime-gallery.pages.dev/ | ギア · https://x.com/giaaibusi |
 | Chinese pose names                                               | https://github.com/anhao/ai-pose-gallery-zh | Anhao                          |

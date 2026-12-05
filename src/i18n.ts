@@ -31,13 +31,13 @@ export const copy = {
     mobileNavigation: '主要导航',
     mobileLibrary: '参考库',
     mobileSaved: '收藏',
-    projectHome: '返回 Muse 繆思首页',
+    projectHome: '返回 MayMay 美美首页',
     projectAbout: '关于与声明',
     projectAboutShort: '关于',
-    projectAboutTitle: '关于 Muse 繆思',
+    projectAboutTitle: '关于 MayMay 美美',
     projectAboutIntro:
-      'Muse 繆思是姿势、服装、人物与发型的角色设计参考库。挑好参考后，可直接产生一张参考图卡，交给 ChatGPT 等 AI 工具生成角色图像。',
-    projectBuiltTitle: 'Muse 的设计与强化',
+      'MayMay 美美是姿势、服装、人物与发型的角色设计参考库。挑好参考后，可直接产生一张参考图卡，交给 ChatGPT 等 AI 工具生成角色图像。',
+    projectBuiltTitle: 'MayMay 的设计与强化',
     projectPoints: [
       ['安全优先的架构', '网站不串接任何生图 API、不保存 API 密钥；你上传的服装或人物图片只在你的浏览器里使用，不会传到任何服务器。参考图卡在本机排版，并以内容安全政策限制对外连线。唯一对外回报的是匿名使用次数：只记哪张图库参考被下载或复制提示词，用来排热门，不记录 IP、不使用 cookie。'],
       ['参考图卡工作流', '可从图库挑选，也可上传自己的服装、人物或发型图片；姿势、服装、人物、发型四格参考加上提示词一次输出，下载即可交给 AI 工具使用，提示词已针对常见平台规范优化。'],
@@ -50,20 +50,20 @@ export const copy = {
       {
         title: '非营利性质',
         items: [
-          'Muse 繆思为个人发起之非营利项目，免费提供使用，无须注册，不刊登广告，亦不贩售任何素材或服务。',
+          'MayMay 美美为个人发起之非营利项目，免费提供使用，无须注册，不刊登广告，亦不贩售任何素材或服务。',
         ],
       },
       {
         title: '开放源代码',
         items: [
           '本网站代码依 MIT 授权条款公开于 {repo}，任何人皆得查看、重制及修改。本项目改作自开源项目 open-pose-costume（作者 hongye007，采 MIT 授权）。',
-          '开源授权范围仅限代码，不及于参考图片；图片著作权归 Muse 所有，使用规范详见下方「使用条款」。',
+          '开源授权范围仅限代码，不及于参考图片；图片著作权归 MayMay 所有，使用规范详见下方「使用条款」。',
         ],
       },
       {
         title: '网站立场',
         items: [
-          'Muse 为参考资料库，不提供图片生成服务。用户选定参考并下载参考图卡后，系自行使用 ChatGPT 等第三方 AI 工具生成图片；本网站仅提供参考资料。',
+          'MayMay 为参考资料库，不提供图片生成服务。用户选定参考并下载参考图卡后，系自行使用 ChatGPT 等第三方 AI 工具生成图片；本网站仅提供参考资料。',
           '所有人物均为 AI 生成之虚构成年人，并非真实人物；姿势参考采用无脸人偶。内衣、泳装及魅力穿搭类别，仅于用户主动选取该分类时显示。',
         ],
       },
@@ -72,19 +72,19 @@ export const copy = {
         items: [
           [
             '姿势',
-            '由 Muse 自行制作。线稿为 AI 生成之无脸人偶，深度图依线稿推算产生。中文名称参考 anhao/ai-pose-gallery-zh（MIT 授权）。',
+            '由 MayMay 自行制作。线稿为 AI 生成之无脸人偶，深度图依线稿推算产生。中文名称参考 anhao/ai-pose-gallery-zh（MIT 授权）。',
           ],
           [
             '服装',
-            '由 Muse 自行制作，均为 AI 生成之隐形人台服装图，分写实及动漫两种画风。',
+            '由 MayMay 自行制作，均为 AI 生成之隐形人台服装图，分写实及动漫两种画风。',
           ],
           [
             '人物',
-            '由 Muse 自行制作，均为 AI 生成之虚构成年人物。',
+            '由 MayMay 自行制作，均为 AI 生成之虚构成年人物。',
           ],
           [
             '发型',
-            '由 Muse 自行制作。正面图为 AI 生成，侧面及背面图依正面图转换视角；发色变换于用户浏览器端完成。',
+            '由 MayMay 自行制作。正面图为 AI 生成，侧面及背面图依正面图转换视角；发色变换于用户浏览器端完成。',
           ],
         ],
       },
@@ -92,7 +92,7 @@ export const copy = {
         title: '使用条款',
         items: [
           [
-            'Muse 自制图片',
+            'MayMay 自制图片',
             '线稿、服装、人物及发型图片均得免费使用、重制及修改，包含商业用途，无须另行申请授权。',
           ],
           [
@@ -304,10 +304,10 @@ export const copy = {
       '同一个角色每次都用同一张人物图。先按收藏，下次从「我的收藏」直接找到它。',
       '上传自己的人物照片时用原始档，不要用截图或缩图，脸部细节才保得住。',
     ],
-    aboutRights: '本网站代码依 MIT 授权条款开源；参考图片不在授权范围内，著作权归 Muse 所有。',
+    aboutRights: '本网站代码依 MIT 授权条款开源；参考图片不在授权范围内，著作权归 MayMay 所有。',
     aboutCaveat: '姿势参考采用无脸人偶，服装、人物及发型均为 AI 生成之虚构素材。完整声明、资料来源及下架申请方式，详见「关于与声明」。',
     footer: '让参考成为起点，让创作走得更远。',
-    footerNotice: '本网站为非营利开源项目，免费提供使用，不刊登广告，亦不贩售任何素材。图片著作权归 Muse 所有。',
+    footerNotice: '本网站为非营利开源项目，免费提供使用，不刊登广告，亦不贩售任何素材。图片著作权归 MayMay 所有。',
     top: '回到顶部',
     savedToast: '已加入收藏',
     removedToast: '已取消收藏',
@@ -347,13 +347,13 @@ export const copy = {
     mobileNavigation: '主要導航',
     mobileLibrary: '參考庫',
     mobileSaved: '收藏',
-    projectHome: '返回 Muse 繆思首頁',
+    projectHome: '返回 MayMay 美美首頁',
     projectAbout: '關於與聲明',
     projectAboutShort: '關於',
-    projectAboutTitle: '關於 Muse 繆思',
+    projectAboutTitle: '關於 MayMay 美美',
     projectAboutIntro:
-      'Muse 繆思是姿勢、服裝、人物與髮型的角色設計參考庫。挑好參考後，可直接產生一張參考圖卡，交給 ChatGPT 等 AI 工具生成角色影像。',
-    projectBuiltTitle: 'Muse 的設計與強化',
+      'MayMay 美美是姿勢、服裝、人物與髮型的角色設計參考庫。挑好參考後，可直接產生一張參考圖卡，交給 ChatGPT 等 AI 工具生成角色影像。',
+    projectBuiltTitle: 'MayMay 的設計與強化',
     projectPoints: [
       ['安全優先的架構', '網站不串接任何生圖 API、不儲存 API 金鑰；你上傳的服裝或人物圖片只在你的瀏覽器裡使用，不會傳到任何伺服器。參考圖卡在本機排版，並以內容安全政策限制對外連線。唯一對外回報的是匿名使用次數：只記哪張圖庫參考被下載或複製提示詞，用來排熱門，不記錄 IP、不使用 cookie。'],
       ['參考圖卡工作流', '可從圖庫挑選，也可上傳自己的服裝、人物或髮型圖片；姿勢、服裝、人物、髮型四格參考加上提示詞一次輸出，下載即可交給 AI 工具使用，提示詞已針對常見平台規範最佳化。'],
@@ -366,20 +366,20 @@ export const copy = {
       {
         title: '非營利性質',
         items: [
-          'Muse 繆思為個人發起之非營利專案，免費提供使用，無須註冊，不刊登廣告，亦不販售任何素材或服務。',
+          'MayMay 美美為個人發起之非營利專案，免費提供使用，無須註冊，不刊登廣告，亦不販售任何素材或服務。',
         ],
       },
       {
         title: '開放原始碼',
         items: [
           '本網站程式碼依 MIT 授權條款公開於 {repo}，任何人皆得檢視、重製及修改。本專案改作自開源專案 open-pose-costume（作者 hongye007，採 MIT 授權）。',
-          '開源授權範圍僅限程式碼，不及於參考圖片；圖片著作權歸 Muse 所有，使用規範詳見下方「使用條款」。',
+          '開源授權範圍僅限程式碼，不及於參考圖片；圖片著作權歸 MayMay 所有，使用規範詳見下方「使用條款」。',
         ],
       },
       {
         title: '網站立場',
         items: [
-          'Muse 為參考資料庫，不提供圖片生成服務。使用者選定參考並下載參考圖卡後，係自行使用 ChatGPT 等第三方 AI 工具生成圖片；本網站僅提供參考資料。',
+          'MayMay 為參考資料庫，不提供圖片生成服務。使用者選定參考並下載參考圖卡後，係自行使用 ChatGPT 等第三方 AI 工具生成圖片；本網站僅提供參考資料。',
           '所有人物均為 AI 生成之虛構成年人，並非真實人物；姿勢參考採用無臉人偶。內衣、泳裝及魅力穿搭類別，僅於使用者主動選取該分類時顯示。',
         ],
       },
@@ -388,19 +388,19 @@ export const copy = {
         items: [
           [
             '姿勢',
-            '由 Muse 自行製作。線稿為 AI 生成之無臉人偶，深度圖依線稿推算產生。中文名稱參考 anhao/ai-pose-gallery-zh（MIT 授權）。',
+            '由 MayMay 自行製作。線稿為 AI 生成之無臉人偶，深度圖依線稿推算產生。中文名稱參考 anhao/ai-pose-gallery-zh（MIT 授權）。',
           ],
           [
             '服裝',
-            '由 Muse 自行製作，均為 AI 生成之隱形人台服裝圖，分寫實及動漫兩種畫風。',
+            '由 MayMay 自行製作，均為 AI 生成之隱形人台服裝圖，分寫實及動漫兩種畫風。',
           ],
           [
             '人物',
-            '由 Muse 自行製作，均為 AI 生成之虛構成年人物。',
+            '由 MayMay 自行製作，均為 AI 生成之虛構成年人物。',
           ],
           [
             '髮型',
-            '由 Muse 自行製作。正面圖為 AI 生成，側面及背面圖依正面圖轉換視角；髮色變換於使用者瀏覽器端完成。',
+            '由 MayMay 自行製作。正面圖為 AI 生成，側面及背面圖依正面圖轉換視角；髮色變換於使用者瀏覽器端完成。',
           ],
         ],
       },
@@ -408,7 +408,7 @@ export const copy = {
         title: '使用條款',
         items: [
           [
-            'Muse 自製圖片',
+            'MayMay 自製圖片',
             '線稿、服裝、人物及髮型圖片均得免費使用、重製及修改，包含商業用途，無須另行申請授權。',
           ],
           [
@@ -620,10 +620,10 @@ export const copy = {
       '同一個角色每次都用同一張人物圖。先按收藏，下次從「我的收藏」直接找到它。',
       '上傳自己的人物照片時用原始檔，不要用截圖或縮圖，臉部細節才保得住。',
     ],
-    aboutRights: '本網站程式碼依 MIT 授權條款開源；參考圖片不在授權範圍內，著作權歸 Muse 所有。',
+    aboutRights: '本網站程式碼依 MIT 授權條款開源；參考圖片不在授權範圍內，著作權歸 MayMay 所有。',
     aboutCaveat: '姿勢參考採用無臉人偶，服裝、人物及髮型均為 AI 生成之虛構素材。完整聲明、資料來源及下架申請方式，詳見「關於與聲明」。',
     footer: '讓參考成為起點，讓創作走得更遠。',
-    footerNotice: '本網站為非營利開源專案，免費提供使用，不刊登廣告，亦不販售任何素材。圖片著作權歸 Muse 所有。',
+    footerNotice: '本網站為非營利開源專案，免費提供使用，不刊登廣告，亦不販售任何素材。圖片著作權歸 MayMay 所有。',
     top: '回到頂部',
     savedToast: '已加入收藏',
     removedToast: '已取消收藏',
@@ -663,13 +663,13 @@ export const copy = {
     mobileNavigation: 'Primary navigation',
     mobileLibrary: 'Library',
     mobileSaved: 'Saved',
-    projectHome: 'Return to the Muse home page',
+    projectHome: 'Return to the MayMay home page',
     projectAbout: 'About & notices',
     projectAboutShort: 'About',
-    projectAboutTitle: 'About Muse',
+    projectAboutTitle: 'About MayMay',
     projectAboutIntro:
-      'Muse is a character-design reference library of poses, outfits, characters and hairstyles. Pick your references and export a reference card ready for ChatGPT or other AI tools.',
-    projectBuiltTitle: 'What Muse adds',
+      'MayMay is a character-design reference library of poses, outfits, characters and hairstyles. Pick your references and export a reference card ready for ChatGPT or other AI tools.',
+    projectBuiltTitle: 'What MayMay adds',
     projectPoints: [
       ['Security-first architecture', 'No image-generation API and no stored API keys. Outfit or character photos you upload are used only inside your browser and are never sent to any server. Reference cards are laid out locally, and a content security policy restricts outside connections. The only thing sent out is an anonymous usage count — which library reference was downloaded or had its prompt copied — used to rank popular references. No IP addresses are stored and no cookies are used.'],
       ['Reference-card workflow', 'Pick from the library or upload your own outfit, character or hairstyle photos. Up to four reference panels — pose, outfit, character, hairstyle — plus a prompt in one image, ready to download and use with AI tools; the prompt is tuned for common platform policies.'],
@@ -682,20 +682,20 @@ export const copy = {
       {
         title: 'Non-profit status',
         items: [
-          'Muse is a personal, non-profit project. It is provided free of charge, requires no registration, carries no advertising and sells no materials or services.',
+          'MayMay is a personal, non-profit project. It is provided free of charge, requires no registration, carries no advertising and sells no materials or services.',
         ],
       },
       {
         title: 'Open source',
         items: [
           'The source code of this website is published on {repo} under the MIT License; anyone may view, reproduce and modify it. This project is adapted from the open-source project open-pose-costume (by hongye007, MIT License).',
-          'The open-source license covers the source code only and does not extend to the reference images, whose copyright belongs to Muse. See the Terms of use below.',
+          'The open-source license covers the source code only and does not extend to the reference images, whose copyright belongs to MayMay. See the Terms of use below.',
         ],
       },
       {
         title: 'Our position',
         items: [
-          'Muse is a reference library and does not provide image generation. After selecting references and downloading a reference card, users generate images themselves with third-party AI tools such as ChatGPT; this website provides reference material only.',
+          'MayMay is a reference library and does not provide image generation. After selecting references and downloading a reference card, users generate images themselves with third-party AI tools such as ChatGPT; this website provides reference material only.',
           'All characters are AI-generated fictional adults, not real persons; pose references use faceless mannequins. The lingerie, swimwear and statement-outfit categories are displayed only when selected by the user.',
         ],
       },
@@ -704,19 +704,19 @@ export const copy = {
         items: [
           [
             'Poses',
-            'Produced by Muse. Line art depicts AI-generated faceless mannequins, and depth maps are derived from the line art. Chinese names reference anhao/ai-pose-gallery-zh (MIT License).',
+            'Produced by MayMay. Line art depicts AI-generated faceless mannequins, and depth maps are derived from the line art. Chinese names reference anhao/ai-pose-gallery-zh (MIT License).',
           ],
           [
             'Outfits',
-            'Produced by Muse; all are AI-generated ghost-mannequin outfit images, in realistic and anime styles.',
+            'Produced by MayMay; all are AI-generated ghost-mannequin outfit images, in realistic and anime styles.',
           ],
           [
             'Characters',
-            'Produced by Muse; all are AI-generated fictional adults.',
+            'Produced by MayMay; all are AI-generated fictional adults.',
           ],
           [
             'Hairstyles',
-            'Produced by Muse. Front views are AI-generated, and side and back views are derived from the front view; hair recoloring is performed in the user’s browser.',
+            'Produced by MayMay. Front views are AI-generated, and side and back views are derived from the front view; hair recoloring is performed in the user’s browser.',
           ],
         ],
       },
@@ -724,7 +724,7 @@ export const copy = {
         title: 'Terms of use',
         items: [
           [
-            'Muse-produced images',
+            'MayMay-produced images',
             'Line art, outfit, character and hairstyle images may be used, reproduced and modified free of charge, including for commercial purposes, without further permission.',
           ],
           [
@@ -940,10 +940,10 @@ export const copy = {
       'Use the same character image every time. Bookmark it so you can find it again under Saved references.',
       'When uploading your own character photo, use the original file rather than a screenshot or thumbnail so facial details survive.',
     ],
-    aboutRights: 'The source code of this website is open source under the MIT License. The reference images are not covered by this license; their copyright belongs to Muse.',
+    aboutRights: 'The source code of this website is open source under the MIT License. The reference images are not covered by this license; their copyright belongs to MayMay.',
     aboutCaveat: 'Pose references use faceless mannequins; outfits, characters and hairstyles are AI-generated fictional materials. For the full notice, sources and takedown requests, see “About & notices”.',
     footer: 'Start with a reference. Make it your own.',
-    footerNotice: 'Muse is a non-profit, open-source project. It is free to use, carries no advertising and sells no materials. Image copyright belongs to Muse.',
+    footerNotice: 'MayMay is a non-profit, open-source project. It is free to use, carries no advertising and sells no materials. Image copyright belongs to MayMay.',
     top: 'Back to top',
     savedToast: 'Reference saved',
     removedToast: 'Reference unsaved',

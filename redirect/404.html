@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MayMay 美美（原 Muse 繆思）</title>
+<link rel="canonical" href="https://maymay.toai.tw/">
+<script src="/encode.js"></script>
+<script>
+(function () {
+  // 只帶這四項；生圖金鑰等其他資料一律不帶
+  var KEYS = ['opc-saved', 'opc-board', 'muse-hair-colors', 'opc-language-choice'];
+  var data = {};
+  try {
+    for (var i = 0; i < KEYS.length; i++) {
+      var v = localStorage.getItem(KEYS[i]);
+      if (v !== null && v.length <= 100000) data[KEYS[i]] = v;
+    }
+  } catch (e) {}
+  var tail = location.hash;
+  try { tail = encodePayload(data, location.hash); } catch (e) {}
+  location.replace('https://maymay.toai.tw' + location.pathname + location.search + tail);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://maymay.toai.tw/"></noscript>
+<style>html,body{margin:0;height:100%;background:#f6f4ef;color:#1f2a24;font-family:"PingFang TC","Noto Sans TC",system-ui,sans-serif}
+.w{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;text-align:center;line-height:1.8;font-size:16px}
+a{color:#1f2a24}</style></head>
+<body><div class="w"><p>Muse 繆思已改名為 MayMay 美美，網址搬到 <a href="https://maymay.toai.tw/">maymay.toai.tw</a><br>Muse is now MayMay: <a href="https://maymay.toai.tw/">maymay.toai.tw</a></p></div></body></html>

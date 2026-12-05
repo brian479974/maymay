@@ -343,7 +343,7 @@ test('下載的換色 PNG 把髮色寫進圖檔文字欄位，圖檔仍然有效
       .png()
       .toBuffer(),
   );
-  const text = 'Muse hairstyle FHS-41 · hair color: Rose pink / 玫瑰粉';
+  const text = 'MayMay hairstyle FHS-41 · hair color: Rose pink / 玫瑰粉';
   const out = image.withPngText(png, 'Comment', text);
   assert.equal(out.length, png.length + 12 + 'Comment'.length + 5 + Buffer.byteLength(text));
   assert.equal(Buffer.from(out.slice(37, 41)).toString('latin1'), 'iTXt');

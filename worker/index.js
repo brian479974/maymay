@@ -5,7 +5,8 @@
 // 2026-11-20 起正式網址是 muse.toai.tw；舊網址 muse.markforged.tw 轉址過去，切換期間兩個都收
 // 2026-11-22 加髮型：類型多 hairstyle（髮型參考）與 haircolor（色票 key）；動作多 color（用到哪個髮色）、
 // recolor（在哪款髮型上試了別的顏色）。網站把髮型那筆分開送，這支還沒重新部署前只有髮型那筆會被拒
-const ORIGINS = ['https://muse.toai.tw', 'https://muse.markforged.tw', 'http://127.0.0.1:5199', 'http://localhost:5199'];
+// 2026-12-05 改名 MayMay 美美，正式網址 maymay.toai.tw；muse.toai.tw 改成轉址頁，舊網址保留
+const ORIGINS = ['https://maymay.toai.tw', 'https://muse.toai.tw', 'https://muse.markforged.tw', 'http://127.0.0.1:5199', 'http://localhost:5199'];
 const ACTIONS = ['card', 'ref', 'prompt', 'color', 'recolor'];
 const KINDS = ['pose', 'costume', 'character', 'hairstyle', 'haircolor'];
 const ID = /^[A-Za-z0-9_-]{1,64}$/;

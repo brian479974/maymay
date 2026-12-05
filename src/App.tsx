@@ -236,10 +236,10 @@ export default function App() {
     document.documentElement.lang = localeOf(lang);
     document.title =
       lang === 'zh'
-        ? 'Muse 繆思 · 姿势、服装、人物、发型参考库'
+        ? 'MayMay 美美 · 姿势、服装、人物、发型参考库'
         : lang === 'tw'
-          ? 'Muse 繆思 · 姿勢、服裝、人物、髮型參考庫'
-          : 'Muse · Pose, outfit, character & hairstyle references';
+          ? 'MayMay 美美 · 姿勢、服裝、人物、髮型參考庫'
+          : 'MayMay · Pose, outfit, character & hairstyle references';
   }, [lang]);
   useEffect(() => {
     storageSet('opc-saved', saved);
@@ -884,7 +884,7 @@ export default function App() {
     downloadController.current = controller;
     setDownloadBusy(true);
     try {
-      const comment = `Muse hairstyle ${item.code} (${chosenVariant.angle}) · hair color: ${color.en} / ${color.zh_tw} / ${color.zh_cn} (${color.key}, ${color.hex}) · recolored in the browser from ${item.hairstyle?.recommendedColor || 'original'}`;
+      const comment = `MayMay hairstyle ${item.code} (${chosenVariant.angle}) · hair color: ${color.en} / ${color.zh_tw} / ${color.zh_cn} (${color.key}, ${color.hex}) · recolored in the browser from ${item.hairstyle?.recommendedColor || 'original'}`;
       const blob = await recoloredPng(chosenVariant, color, comment);
       if (controller.signal.aborted) return;
       const url = URL.createObjectURL(blob);
@@ -1105,9 +1105,9 @@ export default function App() {
           </span>
           <span>
             <strong>
-              Muse<span className="brand-dot">.</span>
+              MayMay<span className="brand-dot">.</span>
             </strong>
-            <span className="brand-zh">繆思</span>
+            <span className="brand-zh">美美</span>
             <span className="brand-sub">REFERENCE ATELIER</span>
           </span>
         </a>
@@ -1225,7 +1225,7 @@ export default function App() {
             aria-label={t.projectHome}
           >
             <img src={`${import.meta.env.BASE_URL}brand/logo-mark.svg`} alt="" />
-            <strong>Muse · 繆思</strong>
+            <strong>MayMay · 美美</strong>
           </button>
           <nav className="top-nav" aria-label={t.library}>
             {navItems
@@ -1698,7 +1698,7 @@ export default function App() {
             )}
           </section>
           <footer>
-            <span className="footer-wordmark">Muse.</span>
+            <span className="footer-wordmark">MayMay.</span>
             <p>{t.footer}</p>
             <button onClick={openSiteNotice}>
               {t.legalLink}

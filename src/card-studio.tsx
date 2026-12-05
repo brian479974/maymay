@@ -190,7 +190,7 @@ export function CardStudio({
     const link = document.createElement('a');
     const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
     link.href = card.url;
-    link.download = `muse-reference-card-${stamp}.jpg`;
+    link.download = `maymay-reference-card-${stamp}.jpg`;
     link.click();
     // 匿名統計：圖卡裡的圖庫參考各 +1（使用者上傳的圖不回報）；有髮型時另記用到的髮色
     track('card', kinds.map(boardItem));
