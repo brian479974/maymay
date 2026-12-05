@@ -1145,7 +1145,7 @@ export default function App() {
             </button>
             <a
               className="social-link github-link"
-              href="https://github.com/brian479974/muse"
+              href="https://github.com/brian479974/maymay"
               target="_blank"
               rel="noopener noreferrer"
               aria-label={t.githubRepo}

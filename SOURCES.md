@@ -18,7 +18,7 @@
   - 使用規則（2026-11-22 Brian：「讓人免費使用，也不要去擔心人家會不會複製」）：可免費使用、複製、修改，含商業作品，不用另外申請；參考圖卡與下載的圖同樣免費使用。深度圖例外（見下）
 - ⚠️ **深度圖限非商業**：Depth Anything V2 Large 權重是 CC BY-NC 4.0（Small 才是 Apache-2.0），網站聲明寫明深度圖只供非商業用途。若要解除，得用 Small 重產全部深度圖（畫面會變，需 Brian 決定）。
 - **隱私**：無帳號、無 cookie、不存 IP；匿名計數只存「參考編號 × 動作 × 次數」與每日總數（`worker/schema.sql`）。上傳圖只在瀏覽器裡用。
-- **移除申請**：GitHub Issues（https://github.com/brian479974/muse/issues），確認後儘快移除。
+- **移除申請**：GitHub Issues（https://github.com/brian479974/maymay/issues），確認後儘快移除。
 - 下方以 hongye007 原專案的紀錄為主，其中「自建扩展」那批（Atomflow 重繪的 42 套服飾、24 組姿勢、28 張人物）**MayMay 沒有收錄**；`data/custom/`、`public/custom/` 在 MayMay 不存在。
 
 ---
